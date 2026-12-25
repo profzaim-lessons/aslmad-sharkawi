@@ -30,5 +30,61 @@
   "page": "https://commons.wikimedia.org/wiki/File%3ASossusvlei_sand_dunes.jpg",
   "licence": "CC BY-SA 2.5",
   "author": "Winfried Bruenken (<a href=\"//commons.wikimedia.org/wiki/User:Amrum\" title=\"User:Amrum\">Amrum</a>)"
+ },
+ "pluie": {
+  "file": "File:Hibiscus petal.jpg",
+  "term": "rain drops",
+  "saved": "pluie.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHibiscus_petal.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:TheMandarin\" title=\"User:TheMandarin\">Nvineeth</a>"
+ },
+ "bouche": {
+  "file": "File:Beautiful lips and eyes - 4tuning car exhibition Bucharest, Romania.jpg",
+  "term": "lips close up",
+  "saved": "bouche.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABeautiful_lips_and_eyes_-_4tuning_car_exhibition_Bucharest%2C_Romania.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/63902768@N00\">Nicu Buculei</a> from Bucharest, Romania"
+ },
+ "repas": {
+  "file": "File:13-09-01-kochtreffen-wien-RalfR-02.jpg",
+  "term": "plate of food",
+  "saved": "repas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A13-09-01-kochtreffen-wien-RalfR-02.jpg",
+  "licence": "CC BY 3.0",
+  "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q15080600\" class=\"extiw\" title=\"d:Q15080600\"><span title=\"German civil engineer and photographer\">Ralf Roletschek</span></a></bdi>"
+ },
+ "ecole": {
+  "file": "File:Oxon Hill High School building PG County MD 2022-02-26 12-57-16 1.jpg",
+  "term": "school building",
+  "saved": "ecole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AOxon_Hill_High_School_building_PG_County_MD_2022-02-26_12-57-16_1.jpg",
+  "licence": "CC BY 4.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lorax\" title=\"User:Lorax\">G. Edward Johnson</a>"
+ },
+ "livre": {
+  "file": "File:Open Book Tahquitz.JPG",
+  "term": "open book",
+  "saved": "livre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AOpen_Book_Tahquitz.JPG",
+  "licence": "Public domain",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:OMCV\" title=\"User:OMCV\">OMCV</a>"
+ },
+ "stylo": {
+  "file": "File:Ballpoint Pen DS.jpg",
+  "term": "ballpoint pen",
+  "saved": "stylo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABallpoint_Pen_DS.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "<b><a href=\"https://en.wikipedia.org/wiki/User:Mydreamsparrow\" class=\"extiw\" title=\"w:User:Mydreamsparrow\">Augustus Binu</a> : <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/phot"
+ },
+ "ecriture": {
+  "file": "File:Handwriting of E. Paravicini in mollusc collection in Museum für Naturkunde Berlin - ZooKeys-279-001-g007.jpg",
+  "term": "handwriting",
+  "saved": "ecriture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHandwriting_of_E._Paravicini_in_mollusc_collection_in_Museum_f%C3%BCr_Naturkunde_Berlin_-_ZooKeys-279-001-g007.jpg",
+  "licence": "CC BY 3.0",
+  "author": "Abraham Breure"
  }
 }

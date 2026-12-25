@@ -354,10 +354,10 @@ svg{flex:0 0 auto}
 @media print{.tt th[scope="row"]{width:88px;min-width:88px}}
 
 /* compact key/value info card */
-.kv{display:grid;grid-template-columns:max-content max-content;gap:10px 26px;margin:4px 0 0;align-items:baseline;justify-content:start}
+.kv{display:block;margin:2px 0 0}
 .kv dt{color:#9fb0cf;font-weight:600;font-size:14px}
-.kv dd{margin:0;color:#ffffff;font-weight:600;font-size:15px}
-@media(max-width:520px){.kv{grid-template-columns:1fr;gap:2px 0}.kv dt{margin-top:8px}}
+.kv dd{margin:0;color:#ffffff;font-weight:600;font-size:15px;text-align:left}
+@media(max-width:520px){.kv{display:block;margin:2px 0 0}.kv dt{color:#9fb0cf;font-weight:600;font-size:14px}}
 
 button.chip{background:#16233c;color:#cfe3ff;border:1px solid #26374f;font-family:inherit}
 button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#fff}
@@ -367,8 +367,6 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 .monotile .tif{font-size:30px;line-height:1;color:#8fc7ff}
 .monotile .monocap{font-size:9px;color:#6b86ad;font-family:Tifinagh,serif}
 
-/* --- publish fixes (Instinct) --- */
-/* word pages reuse the print table .tt on a dark card: restore its paper background so the text is readable */
-table.tt{background:#fff !important}
-/* letter card: let the label/value list fill the card instead of collapsing to the right */
-@media (min-width:521px){.card .kv{justify-content:space-between}}
+.kv .row{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:10px 2px;border-bottom:1px solid #22304c}
+.kv .row:last-child{border-bottom:0}
+@media(max-width:520px){.kv .row{gap:10px}}
