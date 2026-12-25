@@ -1,0 +1,34 @@
+{
+ "eau": {
+  "file": "File:Glass of Water.JPG",
+  "term": "water glass pouring",
+  "saved": "eau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AGlass_of_Water.JPG",
+  "licence": "Public domain",
+  "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://tools.wikimedia.de/~daniel/WikiSense/Gallery.php?wikifam=commons.wikimedia.org&amp;wikilang=en&amp;order=-img_timestamp&amp;img_user_text=Jorgebarr"
+ },
+ "soleil": {
+  "file": "File:Beinn an Dothaidh in morning sun, Scotland.jpg",
+  "term": "sun sky",
+  "saved": "soleil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABeinn_an_Dothaidh_in_morning_sun%2C_Scotland.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:Podzemnik\" title=\"User:Podzemnik\">Michal Klajban</a>"
+ },
+ "vent": {
+  "file": "File:Windmills D1-D4 (Thornton Bank).jpg",
+  "term": "wind turbines landscape",
+  "saved": "vent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AWindmills_D1-D4_%28Thornton_Bank%29.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "<div class=\"fn value\">\nHans Hillewaert</div>"
+ },
+ "sable": {
+  "file": "File:Sossusvlei sand dunes.jpg",
+  "term": "sand dunes desert",
+  "saved": "sable.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ASossusvlei_sand_dunes.jpg",
+  "licence": "CC BY-SA 2.5",
+  "author": "Winfried Bruenken (<a href=\"//commons.wikimedia.org/wiki/User:Amrum\" title=\"User:Amrum\">Amrum</a>)"
+ }
+}

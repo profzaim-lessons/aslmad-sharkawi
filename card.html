@@ -24,44 +24,45 @@
       <rect y="6.6" width="30" height="6.8" fill="#1e9e5a"/><rect y="13.4" width="30" height="6.6" fill="#f2c200"/>
       <text x="15" y="15.4" text-anchor="middle" font-size="13" fill="#d32020" font-family="Tifinagh">ⵣ</text></svg>
   </span>
-    <span>أسلماد شرقاوي<small>ⴰⵙⵍⵎⴰⴷ ⵛⵛⵔⵇⴰⵡⵉ</small></span></a>
+    <span><span data-i18n>أسلماد شرقاوي</span><small>ⴰⵙⵍⵎⴰⴷ ⵛⵛⵔⵇⴰⵡⵉ</small></span></a>
   <div class="tools">
-    <button class="icon-btn" id="searchBtn" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
-    <div class="lang" role="group" aria-label="اللغة">
-      <button data-lang="ar" aria-pressed="true">ع</button>
+    <button class="icon-btn" id="searchBtn" aria-label="بحث" data-ar-aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
+    <div class="lang" role="group" aria-label="اللغة" data-ar-aria-label="اللغة">
+      <button data-lang="ar" aria-pressed="true"><span data-i18n>ع</span></button>
       <button data-lang="tif" aria-pressed="false">ⵜⵉⴼ</button>
       <button data-lang="fr" aria-pressed="false">FR</button>
     </div>
   </div>
-</div><nav class="main" aria-label="أقسام الموقع"><a href="index.html" data-i18n="nav_home">الرئيسية</a><a href="timetable.html" data-i18n="nav_tt">استعمال الزمن</a><a href="lessons.html" data-i18n="nav_lessons">الدروس</a><a href="files.html" data-i18n="nav_files">ملفات تربوية</a><a href="card.html" aria-current="page" data-i18n="nav_card">البطاقة الشخصية</a><a href="posts.html" data-i18n="nav_posts">المنشورات</a><a href="pupil.html" data-i18n="nav_pupil">أنشطة التلميذ</a><a href="about.html" data-i18n="nav_about">عن الموقع</a></nav></header>
+</div><nav class="main" aria-label="أقسام الموقع" data-ar-aria-label="أقسام الموقع"><a href="index.html" data-i18n="nav_home"><span data-i18n>الرئيسية</span></a><a href="timetable.html" data-i18n="nav_tt"><span data-i18n>استعمال الزمن</span></a><a href="lessons.html" data-i18n="nav_lessons"><span data-i18n>الدروس</span></a><a href="letters.html" data-i18n="nav_letters"><span data-i18n>الحروف</span></a><a href="words.html" data-i18n="nav_words"><span data-i18n>الكلمات</span></a><a href="files.html" data-i18n="nav_files"><span data-i18n>ملفات تربوية</span></a><a href="card.html" aria-current="page" data-i18n="nav_card"><span data-i18n>البطاقة الشخصية</span></a><a href="posts.html" data-i18n="nav_posts"><span data-i18n>المنشورات</span></a><a href="pupil.html" data-i18n="nav_pupil"><span data-i18n>أنشطة التلميذ</span></a><a href="about.html" data-i18n="nav_about"><span data-i18n>عن الموقع</span></a></nav></header>
 <main>
 
-<h1>البطاقة الشخصية</h1>
-<p class="lede">بطاقة الأستاذ بثلاث كتابات: العربية، تيفيناغ، والفرنسية. املأ الخانات ثم اطبع البطاقة.</p><figure class="hero-fig"><img src="img/scene/jewelry.jpg" alt="حليّ فضية أمازيغية" loading="lazy"><figcaption>حليّ فضية أمازيغية<span>CC BY-SA 4.0 — Nahan bts</span></figcaption></figure>
+<h1><span data-i18n>البطاقة الشخصية</span></h1>
+<p class="lede"><span data-i18n>بطاقة الأستاذ بثلاث كتابات: العربية، تيفيناغ، والفرنسية. املأ الخانات ثم اطبع البطاقة.</span></p><figure class="hero-fig"><img src="img/scene/jewelry.jpg" alt="حليّ فضية أمازيغية" loading="lazy" data-ar-alt="حليّ فضية أمازيغية"><figcaption><span data-i18n>حليّ فضية أمازيغية</span><span>CC BY-SA 4.0 — Nahan bts</span></figcaption></figure>
 <form class="cardform no-print" id="cardForm">
-  <label class="f">الاسم بالعربية<input name="name_ar" value="اسم التلميذ(ة)" required></label>
-  <label class="f">الاسم بتيفيناغ<input name="name_tif" value="ⵉⵙⵎ ⵏ ⵓⵏⵍⵎⴰⴷ" class="tif"></label>
-  <label class="f">الاسم بالفرنسية<input name="name_fr" value="Nom de l’élève"></label>
-  <label class="f">المؤسسة<input name="school" value="المدرسة الابتدائية …"></label>
-  <label class="f">المادة<input name="subject" value="اللغة الأمازيغية"></label>
-  <label class="f">المستوى<input name="level" value="المستوى الثالث"></label>
-  <label class="f">السنة الدراسية<input name="year" value="2026/2027"></label>
+  <label class="f"><span data-i18n>الاسم بالعربية</span><input name="name_ar" value="اسم التلميذ(ة)" required></label>
+  <label class="f"><span data-i18n>الاسم بتيفيناغ</span><input name="name_tif" value="ⵉⵙⵎ ⵏ ⵓⵏⵍⵎⴰⴷ" class="tif"></label>
+  <label class="f"><span data-i18n>الاسم بالفرنسية</span><input name="name_fr" value="Nom de l’élève"></label>
+  <label class="f"><span data-i18n>المؤسسة</span><input name="school" value="المدرسة الابتدائية …"></label>
+  <label class="f"><span data-i18n>المادة</span><input name="subject" value="اللغة الأمازيغية"></label>
+  <label class="f"><span data-i18n>المستوى</span><input name="level" value="المستوى الثالث"></label>
+  <label class="f"><span data-i18n>السنة الدراسية</span><input name="year" value="2026/2027"></label>
 </form>
 <div class="row no-print" style="margin:16px 0 22px">
-  <button class="btn primary" id="cardPrint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M7 8V4h10v4M7 17H5a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-2"/><rect x="7" y="14" width="10" height="6"/></svg> طباعة البطاقة</button>
-  <button class="btn" id="cardPng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m5 18 5-5 3 3 2-2 4 4"/></svg> تنزيل PNG</button>
+  <button class="btn primary" id="cardPrint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M7 8V4h10v4M7 17H5a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-2"/><rect x="7" y="14" width="10" height="6"/></svg> <span data-i18n>طباعة البطاقة</span></button>
+  <button class="btn" id="cardPng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m5 18 5-5 3 3 2-2 4 4"/></svg> <span data-i18n>تنزيل</span> PNG</button>
 </div>
 <div id="cardPreview"></div>
 </main>
 <footer class="site"><div class="foot">
-  <div>تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026</div>
+  <div><span data-i18n>تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026</span></div>
   <div class="row">
-    <a href="about.html" data-i18n="nav_about">عن الموقع</a>
-    <a href="files.html" data-i18n="nav_files">ملفات تربوية</a>
-    <a href="search.html" data-i18n="nav_search">بحث</a>
+    <a href="about.html" data-i18n="nav_about"><span data-i18n>عن الموقع</span></a>
+    <a href="files.html" data-i18n="nav_files"><span data-i18n>ملفات تربوية</span></a>
+    <a href="search.html" data-i18n="nav_search"><span data-i18n>بحث</span></a>
   </div>
 </div></footer>
 <div id="toast" role="status" aria-live="polite"></div>
+<script src="i18n.js"></script>
 <script src="data.js"></script>
 <script src="site.js"></script>
 </body>

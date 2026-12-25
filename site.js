@@ -12,59 +12,7 @@
   };
 
   /* ---------------- i18n ---------------- */
-  const T = {
-    'الرئيسية': { fr: 'Accueil', tif: 'ⴰⵙⵏⵓⴱⴳ' },
-    'الدروس': { fr: 'Leçons', tif: 'ⵜⵉⵎⵙⵉⵔⵉⵏ' },
-    'استعمال الزمن': { fr: 'Emploi du temps', tif: 'ⴰⵙⵎⵓⵜⵜⴳ ⵏ ⵡⴰⴽⵓⴷ' },
-    'ملفات تربوية': { fr: 'Documents', tif: 'ⵉⴼⵓⵢⵍⴰ' },
-    'البطاقة الشخصية': { fr: 'Carte professionnelle', tif: 'ⵜⴰⴽⴰⵕⴹⴰ ⵜⵓⵎⴰⵏⵜ' },
-    'المنشورات': { fr: 'Actualités', tif: 'ⵉⵎⵢⴰⵡⴰⴷⵏ' },
-    'أنشطة التلميذ': { fr: 'Activités de l’élève', tif: 'ⵜⵉⵎⵀⴰⵍ ⵏ ⵓⵏⵍⵎⴰⴷ' },
-    'المعجم': { fr: 'Lexique', tif: 'ⴰⵎⴰⵡⴰⵍ' },
-    'عن الموقع': { fr: 'À propos', tif: 'ⵖⴼ ⵓⵙⵉⵜ' },
-    'بحث': { fr: 'Recherche', tif: 'ⴰⵙⵉⴳⵣⵉ' },
-    'ابحث في الموقع': { fr: 'Rechercher sur le site', tif: 'ⵙⵉⴳⵣⵉ ⴳ ⵓⵙⵉⵜ' },
-    'أقسام الموقع': { fr: 'Sections du site', tif: 'ⵜⵉⵙⵎⵉⵔⵉⵏ ⵏ ⵓⵙⵉⵜ' },
-    'آخر المنشورات': { fr: 'Dernières actualités', tif: 'ⵉⵎⵢⴰⵡⴰⴷⵏ ⵉⵎⴳⴳⵓⵔⴰ' },
-    'الحروف': { fr: 'Lettres', tif: 'ⵜⵉⵎⵉⵜⴰⵔ' },
-    'المعجم المصوّر': { fr: 'Lexique illustré', tif: 'ⴰⵎⴰⵡⴰⵍ ⵙ ⵜⵡⵍⴰⴼⵉⵏ' },
-    'القصص المسموعة': { fr: 'Contes audio', tif: 'ⵜⵉⵎⵙⴰⵡⴰⵍⵉⵏ' },
-    'الأرقام': { fr: 'Nombres', tif: 'ⵉⵎⴹⴰⵏ' },
-    'الألعاب والاختبارات': { fr: 'Jeux et quiz', tif: 'ⵉⵍⴰⵄⴰⴱⵏ' },
-    'الملفات التربوية': { fr: 'Documents pédagogiques', tif: 'ⵉⴼⵓⵢⵍⴰ ⵉⵙⵍⵎⴰⴷⵏ' },
-    'هدف الدرس': { fr: 'Objectif de la leçon', tif: 'ⴰⵡⵜⵜⴰⵙ ⵏ ⵜⵎⵙⵉⵔⵜ' },
-    'مفردات الدرس': { fr: 'Vocabulaire de la leçon', tif: 'ⴰⵎⴰⵡⴰⵍ ⵏ ⵜⵎⵙⵉⵔⵜ' },
-    'تدريب': { fr: 'Exercice', tif: 'ⴰⵙⵏⵓⴱⴳ' },
-    'الدرس السابق': { fr: 'Leçon précédente', tif: 'ⵜⴰⵎⵙⵉⵔⵜ ⵜⴰⵣⵡⴰⵔⵓⵜ' },
-    'الدرس التالي': { fr: 'Leçon suivante', tif: 'ⵜⴰⵎⵙⵉⵔⵜ ⵜⴰⵍⴰⵏⵉⵜ' },
-    'القصة السابقة': { fr: 'Conte précédent', tif: 'ⵜⴰⵏⴼⵓⵙⵜ ⵜⴰⵣⵡⴰⵔⵓⵜ' },
-    'القصة التالية': { fr: 'Conte suivant', tif: 'ⵜⴰⵏⴼⵓⵙⵜ ⵜⴰⵍⴰⵏⵉⵜ' },
-    'اسمع القصة': { fr: 'Écouter le conte', tif: 'ⵙⵍ ⵉ ⵜⵏⴼⵓⵙⵜ' },
-    'كلمات من القصة': { fr: 'Mots du conte', tif: 'ⵉⵎⵉⴽⴽⵉ ⵏ ⵜⵏⴼⵓⵙⵜ' },
-    'طباعة / PDF': { fr: 'Imprimer / PDF', tif: 'ⵙⵙⵉⴳⵣ' },
-    'تنزيل PNG': { fr: 'Télécharger PNG', tif: 'ⴰⴳⵎ ⵏ PNG' },
-    'تفريغ': { fr: 'Vider', tif: 'ⵙⴼⴰⵔⴳ' },
-    'نسخة PDF جاهزة': { fr: 'PDF prêt', tif: 'PDF ⵉⵡⴷⵏ' },
-    'تحميل PDF': { fr: 'Télécharger PDF', tif: 'ⴰⴳⵎ ⵏ PDF' },
-    'طباعة البطاقة': { fr: 'Imprimer la carte', tif: 'ⵙⵙⵉⴳⵣ ⵜⴰⴽⴰⵕⴹⴰ' },
-    'الاسم بالعربية': { fr: 'Nom en arabe', tif: 'ⵉⵙⵎ ⵙ ⵜⵄⵕⴰⴱⵜ' },
-    'الاسم بتيفيناغ': { fr: 'Nom en tifinagh', tif: 'ⵉⵙⵎ ⵙ ⵜⵉⴼⵉⵏⴰⵖ' },
-    'الاسم بالفرنسية': { fr: 'Nom en français', tif: 'ⵉⵙⵎ ⵙ ⵜⴼⵕⴰⵏⵙⵉⵙⵜ' },
-    'المؤسسة': { fr: 'Établissement', tif: 'ⵜⴰⵎⴰⵡⴰⵙⵜ' },
-    'المادة': { fr: 'Matière', tif: 'ⵜⴰⵙⴳⴰ' },
-    'المستوى': { fr: 'Niveau', tif: 'ⴰⵙⵡⵉⵔ' },
-    'السنة الدراسية': { fr: 'Année scolaire', tif: 'ⴰⵙⴳⴳⵯⴰⵙ ⵏ ⵜⵉⵏⵎⵍ' },
-    'ابحث في الموقع': { fr: 'Rechercher sur le site', tif: 'ⵙⵉⴳⵣⵉ ⴳ ⵓⵙⵉⵜ' },
-    'لا نتيجة': { fr: 'Aucun résultat', tif: 'ⵓⵔ ⵉⵍⵍⴰ ⵓⵣⵎⵎⴻⵍ' },
-    'الكلمات': { fr: 'Mots', tif: 'ⵉⵎⵉⴽⴽⵉ' },
-    'الجمل': { fr: 'Phrases', tif: 'ⵜⵉⵡⵉⵏⴰⵢⵉⵏ' },
-    'الاستماع والتحدث': { fr: 'Écouter et parler', tif: 'ⵜⵉⵙⵍⵉⵜ ⴷ ⵜⵎⵙⴰⵡⴰⵍⵜ' },
-    'القراءة': { fr: 'Lecture', tif: 'ⵜⵉⵖⵔⵉ' },
-    'الكتابة': { fr: 'Écriture', tif: 'ⵜⵉⵔⵔⴰ' },
-    'الظواهر اللغوية': { fr: 'Faits de langue', tif: 'ⵜⵉⵎⵉⵜⴰⵔ ⵜⵓⵜⵍⴰⵢⵜ' },
-    'نطق': { fr: 'Écouter', tif: 'ⵙⵍ' },
-    'الرئيسية': { fr: 'Accueil', tif: 'ⴰⵙⵏⵓⴱⴳ' }
-  };
+  const T = window.I18N || {};
   const MONTHS = {
     fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
     ar: ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
@@ -87,6 +35,18 @@
     });
     document.documentElement.lang = lang === 'ar' ? 'ar' : (lang === 'fr' ? 'fr' : 'ber');
     document.documentElement.dir = 'rtl';
+    $$('.mini[data-fr]').forEach((b) => {
+      const sp = b.querySelector('[data-i18n]');
+      if (!sp) return;
+      if (!sp._ar) sp._ar = sp.textContent;
+      sp.textContent = (lang === 'fr') ? b.dataset.fr : sp._ar;
+    });
+    ['placeholder', 'aria-label', 'title', 'alt', 'value'].forEach((a) => {
+      $$('[data-ar-' + a + ']').forEach((el) => {
+        const k = el.getAttribute('data-ar-' + a).trim();
+        el.setAttribute(a, (lang !== 'ar' && T[k] && T[k][lang]) ? T[k][lang] : el.getAttribute('data-ar-' + a));
+      });
+    });
     $$('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   }
   $$('.lang button').forEach((b) => b.onclick = () => {
@@ -189,131 +149,219 @@
     }).catch(() => toast('لم يُسمح باستخدام المِيكروفون'));
   }
 
-  /* ---------------- timetable ---------------- */
-  const tt = $('#ttTable');
-  if (tt) {
-    const key = 'aslmd-tt';
-    const saved = JSON.parse(localStorage.getItem(key) || '{}');
-    const save = (k, v) => {
-      const st = JSON.parse(localStorage.getItem(key) || '{}');
-      st[k] = v; localStorage.setItem(key, JSON.stringify(st));
+  /* ---------------- timetable (editable, saved) ---------------- */
+  const TT_KEY = 'aslmd-tt-v3';
+  const TT_DAYS = 7;
+  const TT_DEF = {
+    model: 'classic',
+    head: { king: 'المملكة المغربية', min: 'وزارة التربية الوطنية والتعليم الأولي والرياضة',
+            acad: 'الأكاديمية الجهوية للتربية والتكوين', dir: '…………', dirTif: '…………',
+            name: '…………………', school: '…………………', school2: '…………………', year: '2026/2027' },
+    rows: [
+      { t: 'p', time: '08:00 — 10:00', label: 'الحصة الأولى', sec: 1, cells: [] },
+      { t: 'p', time: '10:00 — 12:00', label: 'الحصة الثانية', sec: 2, cells: [] },
+      { t: 'b', time: '12:00 — 14:00', label: 'استراحة الغذاء' },
+      { t: 'p', time: '14:00 — 16:30', label: 'الحصة الثالثة', sec: 3, cells: [] }
+    ]
+  };
+  const ttSheet = $('#ttSheet');
+  if (ttSheet) {
+    const ttBody = $('#ttBody');
+    const clone = (o) => JSON.parse(JSON.stringify(o));
+    let M = (function () {
+      try { const s = JSON.parse(localStorage.getItem(TT_KEY) || 'null'); if (s && s.rows && s.rows.length) return s; } catch (e) {}
+      return clone(TT_DEF);
+    })();
+    const saveTT = () => localStorage.setItem(TT_KEY, JSON.stringify(M));
+    const headId = (k) => '#tt' + k.charAt(0).toUpperCase() + k.slice(1);
+    const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const optsHTML = (cur) => {
+      const tpl = $('#ttOpts');
+      let h = tpl ? tpl.innerHTML : '';
+      if (cur) h = h.replace('value="' + cur + '"', 'value="' + cur + '" selected');
+      return h;
     };
-    $$('[data-r]', tt).forEach((td) => {
-      const k = td.dataset.r + '-' + td.dataset.c + '-' + td.dataset.f;
-      if (saved[k]) td.textContent = saved[k];
-      td.addEventListener('input', () => save(k, td.textContent.trim()));
+    const slotHTML = (ri, ci, si, sl) => (
+      '<div class="slot" data-s="' + (sl.s || '') + '">' +
+      '<select class="subj" data-r="' + ri + '" data-c="' + ci + '" data-i="' + si + '" aria-label="المادة">' + optsHTML(sl.s || '') + '</select>' +
+      '<span class="stxt" contenteditable="true" data-r="' + ri + '" data-c="' + ci + '" data-i="' + si + '" data-ph="1APG · المستوى · 11h30+ q4">' + esc(sl.txt || '') + '</span>' +
+      '<button class="del-slot no-print" data-rs="' + ri + '" data-cs="' + ci + '" data-is="' + si + '" aria-label="حذف الحصة">−</button>' +
+      '</div>');
+    function render() {
+      ttSheet.dataset.model = M.model;
+      $$('.model-btn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.model === M.model)));
+      Object.keys(M.head).forEach((k) => { const el = $(headId(k)); if (el) el.textContent = M.head[k]; });
+      ttBody.innerHTML = M.rows.map((r, ri) => {
+        if (r.t === 'b') {
+          return '<tr class="brk" data-i="' + ri + '"><th scope="row">' +
+            '<span contenteditable="true" data-k="time">' + esc(r.time || '') + '</span>' +
+            '<button class="del no-print" data-del="' + ri + '" aria-label="حذف الصف">×</button></th>' +
+            '<td colspan="' + TT_DAYS + '"><span contenteditable="true" data-k="label">' + esc(r.label) + '</span></td></tr>';
+        }
+        const cells = [];
+        for (let ci = 0; ci < TT_DAYS; ci++) {
+          const slots = (r.cells && r.cells[ci]) || [];
+          let inner = slots.map((sl, si) => slotHTML(ri, ci, si, sl)).join('');
+          if (slots.length < 2) inner += '<button class="add-slot no-print" data-ra="' + ri + '" data-ca="' + ci + '" aria-label="إضافة حصة">+</button>';
+          cells.push('<td data-r="' + ri + '" data-c="' + ci + '">' + inner + '</td>');
+        }
+        return '<tr data-i="' + ri + '" data-sec="' + (r.sec || (ri % 4) + 1) + '"><th scope="row">' +
+          '<span contenteditable="true" data-k="time">' + esc(r.time) + '</span>' +
+          '<small contenteditable="true" data-k="label">' + esc(r.label) + '</small>' +
+          '<button class="del no-print" data-del="' + ri + '" aria-label="حذف الصف">×</button></th>' + cells.join('') + '</tr>';
+      }).join('');
+      bindRows();
+    }
+    function cellOf(ri, ci) {
+      M.rows[ri].cells = M.rows[ri].cells || [];
+      M.rows[ri].cells[ci] = M.rows[ri].cells[ci] || [];
+      return M.rows[ri].cells[ci];
+    }
+    function bindRows() {
+      $$('[data-k]', ttBody).forEach((el) => {
+        el.addEventListener('input', () => {
+          const i = +el.closest('tr').dataset.i;
+          M.rows[i][el.dataset.k] = el.textContent.trim(); saveTT();
+        });
+      });
+      $$('select.subj', ttBody).forEach((sel) => {
+        sel.onchange = () => {
+          const arr = cellOf(+sel.dataset.r, +sel.dataset.c);
+          arr[+sel.dataset.i] = Object.assign({}, arr[+sel.dataset.i], { s: sel.value });
+          sel.closest('.slot').dataset.s = sel.value;
+          saveTT();
+        };
+      });
+      $$('.stxt', ttBody).forEach((sp) => {
+        sp.addEventListener('input', () => {
+          const arr = cellOf(+sp.dataset.r, +sp.dataset.c);
+          arr[+sp.dataset.i] = Object.assign({}, arr[+sp.dataset.i], { txt: sp.textContent.trim() });
+          saveTT();
+        });
+      });
+      $$('[data-del]', ttBody).forEach((b) => {
+        b.onclick = () => { M.rows.splice(+b.dataset.del, 1); saveTT(); render(); };
+      });
+      $$('.add-slot', ttBody).forEach((b) => {
+        b.onclick = () => { cellOf(+b.dataset.ra, +b.dataset.ca).push({ s: '', txt: '' }); saveTT(); render(); };
+      });
+      $$('.del-slot', ttBody).forEach((b) => {
+        b.onclick = () => { cellOf(+b.dataset.rs, +b.dataset.cs).splice(+b.dataset.is, 1); saveTT(); render(); };
+      });
+    }
+    Object.keys(TT_DEF.head).forEach((k) => {
+      const el = $(headId(k));
+      if (el) el.addEventListener('input', () => { M.head[k] = el.textContent.trim(); saveTT(); });
     });
-    $$('select.subj', tt).forEach((sel) => {
-      const td = sel.closest('td');
-      const k = 's-' + sel.dataset.r + '-' + sel.dataset.c;
-      if (saved[k]) { sel.value = saved[k]; td.dataset.s = saved[k]; }
-      sel.onchange = () => { td.dataset.s = sel.value; save(k, sel.value); };
+    $$('.model-btn').forEach((b) => {
+      b.onclick = () => { M.model = b.dataset.model; saveTT(); render(); };
     });
-    ['ttName', 'ttSchool', 'ttYear', 'ttDir'].forEach((id) => {
-      const el = $('#' + id);
-      if (!el) return;
-      const v = localStorage.getItem('aslmd-' + id);
-      if (v) el.textContent = v;
-      el.addEventListener('input', () => localStorage.setItem('aslmd-' + id, el.textContent));
-    });
-    $('#ttPrint').onclick = () => window.print();
-    $('#ttClear').onclick = () => {
-      if (!confirm('تفريغ الجدول؟')) return;
-      localStorage.removeItem(key);
-      $$('[data-r]', tt).forEach((td) => td.textContent = '');
-      $$('select.subj', tt).forEach((sel) => { sel.value = ''; sel.closest('td').dataset.s = ''; });
+    if ($('#ttAddPeriod')) $('#ttAddPeriod').onclick = () => {
+      const n = M.rows.filter((r) => r.t === 'p').length + 1;
+      M.rows.push({ t: 'p', time: '—', label: 'الحصة ' + n, sec: ((n - 1) % 4) + 1, cells: [] });
+      saveTT(); render();
     };
-    $('#ttPng').onclick = () => exportTablePng();
+    if ($('#ttAddBreak')) $('#ttAddBreak').onclick = () => {
+      M.rows.push({ t: 'b', time: '', label: 'استراحة' }); saveTT(); render();
+    };
+    if ($('#ttPrint')) $('#ttPrint').onclick = () => window.print();
+    if ($('#ttPdf')) $('#ttPdf').onclick = () => { toast('اختر «حفظ بصيغة PDF» في نافذة الطباعة'); setTimeout(() => window.print(), 400); };
+    if ($('#ttPng')) $('#ttPng').onclick = () => exportTableImage('image/png', 'png');
+    if ($('#ttJpg')) $('#ttJpg').onclick = () => exportTableImage('image/jpeg', 'jpg');
+    if ($('#ttClear')) $('#ttClear').onclick = () => {
+      if (!confirm('تصفير الجدول والبيانات؟')) return;
+      M = clone(TT_DEF); saveTT(); render();
+    };
+    render();
   }
 
-  function exportTablePng() {
+  function exportTableImage(mime, ext) {
     const table = $('#ttTable');
+    if (!table) return;
     const trs = $$('tbody tr', table);
     const cols = 8;
-    const cw = 132, rh = 74, brh = 26, pad = 30, headh = 78;
+    const cw = 132, rh = 118, brh = 26, pad = 30, headh = 96;
     let H = pad * 2 + headh;
     trs.forEach((tr) => { H += tr.classList.contains('brk') ? brh : rh; });
-    H += 40;
+    H += 90;
     const W = pad * 2 + cw * cols;
     const c = document.createElement('canvas');
     const s = 2; c.width = W * s; c.height = H * s;
     const x = c.getContext('2d'); x.scale(s, s);
     x.fillStyle = '#fff'; x.fillRect(0, 0, W, H);
     const F = '"Cairo", "Noto Naskh Arabic", sans-serif';
-    // ministry head
+    const FT = '"Tifinagh", "Cairo", sans-serif';
+    const txt = (id, dflt) => { const el = $('#' + id); return el ? el.textContent.trim() : dflt; };
     x.fillStyle = '#111'; x.textBaseline = 'alphabetic';
     x.textAlign = 'right'; x.font = '700 13px ' + F;
-    x.fillText('المملكة المغربية', W - pad, pad + 12);
-    x.font = '400 11px ' + F; x.fillStyle = '#444';
-    x.fillText('وزارة التربية الوطنية والتعليم الأولي والرياضة', W - pad, pad + 28);
-    x.textAlign = 'left'; x.fillStyle = '#111'; x.font = '700 13px ' + F;
-    x.fillText('الأكاديمية الجهوية للتربية والتكوين', pad, pad + 12);
-    x.font = '400 11px ' + F; x.fillStyle = '#444';
-    const dir = ($('#ttDir') || {}).textContent || '…………';
-    x.fillText('المديرية الإقليمية: ' + dir, pad, pad + 28);
-    x.strokeStyle = '#111'; x.lineWidth = 1.6;
-    x.beginPath(); x.moveTo(pad, pad + 40); x.lineTo(W - pad, pad + 40); x.stroke();
-    // title line
-    const name = ($('#ttName') || {}).textContent || '';
-    const school = ($('#ttSchool') || {}).textContent || '';
-    const year = ($('#ttYear') || {}).textContent || '';
-    x.textAlign = 'right'; x.fillStyle = '#111'; x.font = '600 12px ' + F;
-    x.fillText('استعمال الزمن — الأستاذ(ة): ' + name, W - pad, pad + 60);
-    x.textAlign = 'left'; x.font = '400 11px ' + F; x.fillStyle = '#444';
-    x.fillText('المؤسسة: ' + school + '   —   السنة الدراسية: ' + year, pad, pad + 60);
-
+    x.fillText(txt('ttKing', ''), W - pad, pad + 14);
+    x.font = '400 10.5px ' + F; x.fillStyle = '#333';
+    x.fillText(txt('ttMin', ''), W - pad, pad + 30);
+    x.fillText(txt('ttAcad', ''), W - pad, pad + 46);
+    x.textAlign = 'left'; x.font = '400 11px ' + FT;
+    x.fillText('ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ', pad, pad + 14);
+    x.fillText('ⵜⴰⵎⴰⵡⴰⵙⵜ ⵏ ⵓⵙⵍⵎⴷ ⴰⵏⴰⵎⵓⵔ', pad, pad + 30);
+    x.fillText('ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⴰⵏⴰⵎⵓⵔⵜ ⵏ ⵓⵙⵍⵎⴷ', pad, pad + 46);
+    x.textAlign = 'center'; x.fillStyle = '#111'; x.font = '700 14px ' + F;
+    x.fillText('ⵣ', W / 2, pad + 30);
+    x.strokeStyle = '#111'; x.lineWidth = 1.4;
+    x.beginPath(); x.moveTo(pad, pad + 56); x.lineTo(W - pad, pad + 56); x.stroke();
+    x.textAlign = 'right'; x.font = '400 11px ' + F; x.fillStyle = '#222';
+    x.fillText('المديرية الإقليمية ب' + txt('ttDir', ''), W - pad, pad + 72);
+    x.textAlign = 'left'; x.font = '400 11px ' + FT;
+    x.fillText('ⵜⴰⵎⵀⵍⴰ ⵜⴰⵙⴳⴰⵡⵜ ⴳ ' + txt('ttDirTif', ''), pad, pad + 72);
+    x.textAlign = 'center'; x.fillStyle = '#111'; x.font = '700 12.5px ' + F;
+    x.fillText('استعمال الزمن — ⵓⵙⵎⵓⵜⵜⵉ ⵏ ⵡⴰⴽⵓⴷ', W / 2, pad + 88);
     let y = pad + headh;
     const head = ['التوقيت', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
-    x.strokeStyle = '#111'; x.lineWidth = 1.2;
     head.forEach((h, i) => {
       const cx = pad + i * cw;
-      x.fillStyle = '#f1f3f5'; x.fillRect(cx, y, cw, 30); x.strokeRect(cx, y, cw, 30);
-      x.fillStyle = '#111'; x.font = '700 11.5px ' + F; x.textAlign = 'center'; x.textBaseline = 'middle';
-      x.fillText(h, cx + cw / 2, y + 15);
+      x.fillStyle = '#f1f3f5'; x.fillRect(cx, y, cw, 26); x.strokeStyle = '#111'; x.lineWidth = 1.1; x.strokeRect(cx, y, cw, 26);
+      x.fillStyle = '#111'; x.font = '700 10.5px ' + F; x.textAlign = 'center'; x.textBaseline = 'middle';
+      x.fillText(h, cx + cw / 2, y + 13);
     });
-    y += 30;
+    y += 26;
+    const COL = { a: '#dbe7ff', b: '#d8f0e2', c: '#fff0d0', d: '#e9ddff', e: '#ffdada', f: '#d6f2f5', g: '#f3ecdc', h: '#e6ebf0' };
     trs.forEach((tr) => {
       if (tr.classList.contains('brk')) {
-        const th = $('th', tr).textContent.trim();
-        const td = $('td', tr).textContent.trim();
+        const td = ($('td', tr) || {}).textContent || '';
         x.fillStyle = '#f1f3f5'; x.fillRect(pad, y, cw, brh); x.strokeRect(pad, y, cw, brh);
-        x.fillStyle = '#555'; x.font = '400 9.5px ' + F; x.textAlign = 'center';
-        x.fillText(th, pad + cw / 2, y + brh / 2);
-        x.fillStyle = '#f7f8f9'; x.fillRect(pad + cw, y, cw * (cols - 1), brh);
-        x.strokeRect(pad + cw, y, cw * (cols - 1), brh);
-        x.fillStyle = '#555'; x.font = '400 10.5px ' + F;
-        x.fillText(td, pad + cw + (cw * (cols - 1)) / 2, y + brh / 2);
+        x.fillStyle = '#f7f8f9'; x.fillRect(pad + cw, y, cw * (cols - 1), brh); x.strokeRect(pad + cw, y, cw * (cols - 1), brh);
+        x.fillStyle = '#555'; x.font = '400 10.5px ' + F; x.textAlign = 'center';
+        x.fillText(td.trim(), pad + cw + (cw * (cols - 1)) / 2, y + brh / 2);
         y += brh; return;
       }
       const th = $('th', tr);
-      const t1 = ($('small', th) || {}).textContent || '';
-      x.strokeRect(pad, y, cw, rh);
+      const t0 = ($('span', th) || {}).textContent || '';
       x.fillStyle = '#fafafa'; x.fillRect(pad, y, cw, rh); x.strokeRect(pad, y, cw, rh);
-      x.fillStyle = '#111'; x.font = '600 9.5px ' + F; x.textAlign = 'center';
-      x.fillText(th.childNodes[0].textContent.trim(), pad + cw / 2, y + rh / 2 - 7);
-      x.fillStyle = '#555'; x.font = '400 9px ' + F;
-      x.fillText(t1, pad + cw / 2, y + rh / 2 + 9);
+      x.fillStyle = '#111'; x.font = '600 10px ' + F; x.textAlign = 'center'; x.textBaseline = 'middle';
+      x.fillText(t0.trim(), pad + cw / 2, y + rh / 2);
       $$('td', tr).forEach((td, ci) => {
         const cx = pad + (ci + 1) * cw;
-        x.strokeRect(cx, y, cw, rh);
-        const COL = { a: '#e8f0ff', b: '#e9f7ef', c: '#fff6e5', d: '#f3ecff', e: '#ffecec', f: '#e6f7f8', g: '#f5f0e6', h: '#eef1f4' };
-        const sel = td.querySelector('.subj');
-        const sub = sel ? (sel.options[sel.selectedIndex] || {}).text : '';
-        const lvl = (td.querySelector('.lvl') || {}).textContent || '';
-        const col = td.dataset.s && COL[td.dataset.s];
-        if (col) { x.fillStyle = col; x.fillRect(cx, y, cw, rh); }
-        x.strokeRect(cx, y, cw, rh);
-        x.textAlign = 'center'; x.fillStyle = '#111'; x.font = '700 10px ' + F;
-        if (sub && sub !== '—') x.fillText(sub.slice(0, 18), cx + cw / 2, y + rh / 2 - 6);
-        x.fillStyle = '#333'; x.font = '400 10px ' + F;
-        if (lvl) x.fillText(lvl.slice(0, 20), cx + cw / 2, y + rh / 2 + 10);
+        x.strokeStyle = '#111'; x.lineWidth = 1.1; x.strokeRect(cx, y, cw, rh);
+        const slots = $$('.slot', td);
+        const hh = slots.length ? rh / slots.length : rh;
+        slots.forEach((sl, si) => {
+          const sub = sl.dataset.s;
+          if (sub && COL[sub]) { x.fillStyle = COL[sub]; x.fillRect(cx, y + si * hh, cw, hh); x.strokeRect(cx, y + si * hh, cw, hh); }
+          const body = (sl.querySelector('.stxt') || {}).textContent || '';
+          x.fillStyle = '#111'; x.font = '600 9px ' + F; x.textAlign = 'center';
+          const lines = body.split('·').map((z) => z.trim()).filter(Boolean);
+          lines.forEach((ln, li) => x.fillText(ln.slice(0, 20), cx + cw / 2, y + si * hh + hh / 2 + (li - (lines.length - 1) / 2) * 12));
+        });
       });
       y += rh;
     });
-    x.fillStyle = '#666'; x.font = '10px ' + F; x.textAlign = 'center';
-    x.fillText('تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026', W / 2, y + 22);
+    x.fillStyle = '#333'; x.font = '600 11px ' + F; x.textAlign = 'center';
+    ['الأستاذ(ة)', 'المدير(ة)', 'المفتش(ة)'].forEach((t, i) => {
+      x.fillText(t, pad + cw + (cw * 7) * (i + 1) / 4, y + 24);
+    });
+    x.fillStyle = '#666'; x.font = '10px ' + F;
+    x.fillText('تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026', W / 2, y + 62);
     const a = document.createElement('a');
-    a.download = 'استعمال-الزمن.png'; a.href = c.toDataURL('image/png'); a.click();
+    a.download = 'استعمال-الزمن.' + ext;
+    a.href = c.toDataURL(mime, 0.92);
+    a.click();
     toast('نُزّلت الصورة');
   }
 
@@ -367,6 +415,32 @@
     };
   }
 
+
+  /* ---------------- lesson quiz (inline) ---------------- */
+  function bindQuiz() {
+    $$('[data-quiz]').forEach((box) => {
+      if (box.dataset.bound) return;
+      box.dataset.bound = '1';
+      const btns = $$('.mini', box);
+      btns.forEach((b) => b.onclick = () => {
+        if (box.dataset.done) return;
+        box.dataset.done = '1';
+        const ok = b.dataset.ok === 'True' || b.dataset.ok === 'true';
+        b.classList.add(ok ? 'ok' : 'bad');
+        let right = null;
+        btns.forEach((x) => {
+          if (x.dataset.ok === 'True' || x.dataset.ok === 'true') { x.classList.add('ok'); right = x; }
+          x.disabled = true;
+        });
+        const line = document.createElement('p');
+        line.className = 'qres ' + (ok ? 'good' : 'bad');
+        line.textContent = ok ? 'إجابة صحيحة ✓' : 'إجابة خاطئة — الصحيح: ' + (right ? right.textContent : '');
+        box.insertAdjacentElement('afterend', line);
+      });
+    });
+  }
+  bindQuiz();
+
   /* ---------------- games ---------------- */
   const ga = $('#gameArea');
   const bestOf = (k) => +(localStorage.getItem('aslmd-best-' + k) || 0);
@@ -413,14 +487,25 @@
         opts = [correct].concat(pick(D.numbers.filter((x) => x.v !== n.v), 3).map((x) => String(x.v)));
       }
       opts = pick(opts, opts.length);
-      host.innerHTML = `<div class="card"><div class="meta">سؤال ${qn} من ${total} · النتيجة ${score}</div>${prompt}
+      host.innerHTML = `<div class="card"><div class="meta qbar">سؤال ${qn} من ${total} · النتيجة ${score}</div>${prompt}
         <div class="row" style="margin-top:12px">${opts.map((o) => `<button class="mini" data-o="${o}" style="flex:1;padding:12px">${o}</button>`).join('')}</div></div>`;
       $$('.mini', host).forEach((b) => b.onclick = () => {
+        if (host.dataset.locked) return;
+        host.dataset.locked = '1';
         const ok = b.dataset.o === correct;
         if (ok) score++;
-        b.style.borderColor = ok ? '#2ec4b6' : '#ef4444';
-        $$('.mini', host).forEach((x) => x.disabled = true);
-        setTimeout(next, 420);
+        b.classList.add(ok ? 'ok' : 'bad');
+        $$('.mini', host).forEach((x) => {
+          if (x.dataset.o === correct) x.classList.add('ok');
+          x.disabled = true;
+        });
+        const line = document.createElement('p');
+        line.className = 'qres ' + (ok ? 'good' : 'bad');
+        line.textContent = ok ? 'إجابة صحيحة ✓' : 'إجابة خاطئة — الصحيح: ' + correct;
+        host.querySelector('.card').appendChild(line);
+        const bar = host.querySelector('.qbar');
+        if (bar) bar.textContent = 'سؤال ' + qn + ' من ' + total + ' · النتيجة ' + score;
+        setTimeout(() => { host.dataset.locked = ''; next(); }, 950);
       });
     };
     next();
