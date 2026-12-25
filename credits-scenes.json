@@ -1,0 +1,92 @@
+{
+ "script": {
+  "file": "scene/script.jpg",
+  "title": "File:Notebook of a Moroccan student from Imouzzer Marmoucha (Tifinagh).jpg",
+  "license": "CC0",
+  "artist": "Mounir Neddi",
+  "width": 2544,
+  "height": 3456,
+  "source": "https://commons.wikimedia.org/wiki/File:Notebook_of_a_Moroccan_student_from_Imouzzer_Marmoucha_(Tifinagh).jpg",
+  "bytes": 1140340
+ },
+ "atlas": {
+  "file": "scene/atlas.jpg",
+  "title": "File:Arhbalou Trees High Atlas Al Haouz Morocco Oct25 A7CR 08382.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Timothy A. Gonsalves",
+  "width": 9251,
+  "height": 5782,
+  "source": "https://commons.wikimedia.org/wiki/File:Arhbalou_Trees_High_Atlas_Al_Haouz_Morocco_Oct25_A7CR_08382.jpg",
+  "bytes": 1052863
+ },
+ "books": {
+  "file": "scene/books.jpg",
+  "title": "File:Manuscript Leaves from an Arabic Manuscript MET sf21-148-5s3.jpg",
+  "license": "CC0",
+  "artist": "Wikimedia Commons",
+  "width": 1895,
+  "height": 2323,
+  "source": "https://commons.wikimedia.org/wiki/File:Manuscript_Leaves_from_an_Arabic_Manuscript_MET_sf21-148-5s3.jpg",
+  "bytes": 1627764
+ },
+ "jewelry": {
+  "file": "scene/jewelry.jpg",
+  "title": "File:Tizrzay.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Nahan bts",
+  "width": 3264,
+  "height": 2448,
+  "source": "https://commons.wikimedia.org/wiki/File:Tizrzay.jpg",
+  "bytes": 429523
+ },
+ "kasbah": {
+  "file": "scene/kasbah.jpg",
+  "title": "File:Ksar Aït Benhaddou, Marocco (أيت بن حدو، المغرب, ⴰⵢⵜ ⵃⴰⴷⴷⵓ).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Petar Milošević",
+  "width": 8160,
+  "height": 5048,
+  "source": "https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg",
+  "bytes": 949102
+ },
+ "madrasa": {
+  "file": "scene/madrasa.jpg",
+  "title": "File:Main courtyard of Bou Inania Madrasa, Fez, Marocco.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Petar Milošević",
+  "width": 8160,
+  "height": 6120,
+  "source": "https://commons.wikimedia.org/wiki/File:Main_courtyard_of_Bou_Inania_Madrasa,_Fez,_Marocco.jpg",
+  "bytes": 991059
+ },
+ "desert": {
+  "file": "scene/desert.jpg",
+  "title": "File:Camel Tour on Erg Chebbi riding across the dunes.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Johannes K Becker",
+  "width": 7360,
+  "height": 4912,
+  "source": "https://commons.wikimedia.org/wiki/File:Camel_Tour_on_Erg_Chebbi_riding_across_the_dunes.jpg",
+  "bytes": 232454
+ },
+ "argan": {
+  "file": "scene/argan.jpg",
+  "title": "File:Goats in argan trees-morocco.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Yair Haklai",
+  "width": 4032,
+  "height": 1908,
+  "source": "https://commons.wikimedia.org/wiki/File:Goats_in_argan_trees-morocco.jpg",
+  "bytes": 610169
+ },
+ "pottery": {
+  "file": "scene/pottery.jpg",
+  "title": "File:Large vessel for storing oil Berber people Algeria 17022019 4878.jpg",
+  "license": "CC0",
+  "artist": "Vassil",
+  "width": 2232,
+  "height": 4529,
+  "source": "https://commons.wikimedia.org/wiki/File:Large_vessel_for_storing_oil_Berber_people_Algeria_17022019_4878.jpg",
+  "bytes": 838943
+ }
+}
