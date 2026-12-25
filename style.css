@@ -366,3 +366,9 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 .monotile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:100%;height:100%;min-height:62px;border-radius:12px;background:linear-gradient(135deg,#1c2f52,#101a2c);border:1px solid #26374f}
 .monotile .tif{font-size:30px;line-height:1;color:#8fc7ff}
 .monotile .monocap{font-size:9px;color:#6b86ad;font-family:Tifinagh,serif}
+
+/* --- publish fixes (Instinct) --- */
+/* word pages reuse the print table .tt on a dark card: restore its paper background so the text is readable */
+table.tt{background:#fff !important}
+/* letter card: let the label/value list fill the card instead of collapsing to the right */
+@media (min-width:521px){.card .kv{justify-content:space-between}}
