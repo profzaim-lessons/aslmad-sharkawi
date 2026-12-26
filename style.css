@@ -376,3 +376,6 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 
 .pic{position:relative}
 .pic .cc{position:absolute;inset-inline-end:3px;bottom:3px;width:16px;height:16px;border-radius:50%;background:rgba(10,15,28,.72);color:#cfe3ff;font-size:10px;line-height:16px;text-align:center;text-decoration:none}
+
+.frtext{margin-top:16px;border-top:1px solid #22304c;padding-top:12px}
+.frtext summary{cursor:pointer;color:#7cc4ff;font-weight:600;font-size:14px}
