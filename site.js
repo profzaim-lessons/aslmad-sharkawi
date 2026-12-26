@@ -56,24 +56,45 @@
 
   /* ---------------- search ---------------- */
   const qEl = $('#q');
+  // البحث لا يفرّق بين الهمزات ولا التشكيل ولا الحركات الفرنسية
+  const norm = (s) => (s == null ? '' : String(s)).toLowerCase()
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+    .replace(/\u0649/g, '\u064A')
+    .replace(/\u0626/g, '\u064A')
+    .replace(/\u0624/g, '\u0648')
+    .replace(/\u0629/g, '\u0647')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .trim();
+  function wPic(w) {
+    const im = w.im || [];
+    if (im[0] === 'img') return `<img src="img/${im[1]}" alt="" loading="lazy">`;
+    if (im[0] === 'svg' && window.SVGS && window.SVGS[im[1]]) return window.SVGS[im[1]];
+    return '';
+  }
   function search(term) {
-    const q = (term || '').trim().toLowerCase();
+    const qn = norm(term);
     const box = $('#results');
     if (!box) return;
-    if (!q) { box.innerHTML = ''; return; }
-    const hit = (s) => (s || '').toString().toLowerCase().includes(q);
-    const words = (D.words || []).filter((w) => hit(w.ar) || hit(w.fr) || hit(w.l) || hit(w.t));
-    const letters = (D.letters || []).filter((l) => hit(l.c) || hit(l.name) || hit(l.ar));
+    if (!qn) { box.innerHTML = ''; return; }
+    const hit = (s) => norm(s).includes(qn);
+    const words = (D.words || []).map((w, i) => ({ w, i })).filter(({ w }) => hit(w.ar) || hit(w.fr) || hit(w.l) || hit(w.t));
+    const sentences = (D.sentences || []).filter((s) => hit(s.ar) || hit(s.fr) || hit(s.l) || hit(s.t));
+    const letters = (D.letters || []).map((l, i) => ({ l, i })).filter(({ l }) => hit(l.c) || hit(l.name) || hit(l.ar) || hit(l.iso));
     const lessons = (D.lessons || []).map((l, i) => ({ l, i })).filter(({ l }) => hit(l.title) || hit(l.obj) || hit(l.axis));
-    const stories = (D.stories || []).map((s, i) => ({ s, i })).filter(({ s }) => hit(s.title) || hit(s.body) || hit(s.moral));
-    const posts = (D.posts || []).filter((p) => hit(p.title) || p.body.join(' ').toLowerCase().includes(q));
+    const stories = (D.stories || []).map((s, i) => ({ s, i })).filter(({ s }) => hit(s.title) || hit(s.body) || hit(s.moral) || hit(s.fr_body));
+    const posts = (D.posts || []).filter((p) => hit(p.title) || (p.body || []).join(' ').toLowerCase().includes(qn));
     let out = '';
     const group = (title, n, items) => n ? `<div class="result-group"><h2>${title} (${n})</h2><div class="items">${items}</div></div>` : '';
-    out += group('الكلمات', words.length, words.slice(0, 24).map((w) => `<a class="item" href="words.html#${encodeURIComponent(w.t)}">
-        <div class="pic">${w.im && w.im[0] === 'img' ? `<img src="img/${w.im[1]}" alt="" loading="lazy">` : ''}</div>
-        <div><div class="t">${w.t}</div><div class="lat">${w.l}</div><div class="ar">${w.ar}</div><div class="fr">${w.fr}</div></div></a>`).join(''));
-    out += group('الحروف', letters.length, letters.map((l) => `<a class="item" href="letters.html"><div><div class="t">${l.c}</div>
-        <div class="ar">${l.name} — ${l.ar || ''}</div></div></a>`).join(''));
+    out += group('الكلمات', words.length, words.slice(0, 24).map(({ w, i }) => `<a class="item" href="word-${String(i + 1).padStart(3, '0')}.html">
+        <div class="pic">${wPic(w)}</div>
+        <div><div class="t tif">${w.t}</div><div class="lat">${w.l}</div><div class="ar">${w.ar}</div><div class="fr">${w.fr}</div></div></a>`).join('')
+      + (words.length > 24 ? `<p class="meta">و${words.length - 24} نتيجة أخرى. <a href="words.html">افتح صفحة الكلمات لتصفية أدق</a>.</p>` : ''));
+    out += group('الجمل', sentences.length, sentences.map((s) => `<a class="item" href="sentences.html">
+        <div class="pic">${wPic(s)}</div>
+        <div><div class="t tif">${s.t}</div><div class="ar">${s.ar}</div><div class="fr">${s.fr}</div></div></a>`).join(''));
+    out += group('الحروف', letters.length, letters.map(({ l, i }) => `<a class="item" href="letter-${String(i + 1).padStart(2, '0')}.html">
+        <div><div class="t tif">${l.c}</div><div class="ar">${l.name} — ${l.ar || ''}</div></div></a>`).join(''));
     out += group('الدروس', lessons.length, lessons.map(({ l, i }) => `<a class="item" href="lesson-${String(i + 1).padStart(2, '0')}.html">
         <div><div class="ar" style="font-weight:600">${l.title}</div><div class="fr">المستوى ${l.lv} · ${l.axis}</div></div></a>`).join(''));
     out += group('القصص', stories.length, stories.map(({ s, i }) => `<a class="item" href="story-${String(i + 1).padStart(2, '0')}.html">
