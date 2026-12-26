@@ -86,5 +86,37 @@
   "page": "https://commons.wikimedia.org/wiki/File%3AHandwriting_of_E._Paravicini_in_mollusc_collection_in_Museum_f%C3%BCr_Naturkunde_Berlin_-_ZooKeys-279-001-g007.jpg",
   "licence": "CC BY 3.0",
   "author": "Abraham Breure"
+ },
+ "feu-de-camp": {
+  "file": "File:FIRE 01.JPG",
+  "term": "campfire",
+  "saved": "feu-de-camp.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFIRE_01.JPG",
+  "licence": "CC BY-SA 3.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:MarcusObal\" title=\"User:MarcusObal\">MarcusObal</a>"
+ },
+ "amitie": {
+  "file": "File:All friends together^ - geograph.org.uk - 263962.jpg",
+  "term": "friends together",
+  "saved": "amitie.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAll_friends_together%5E_-_geograph.org.uk_-_263962.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/14997\">John Lucas</a>"
+ },
+ "foret": {
+  "file": "File:Meenikunno maastikukaiteala.jpg",
+  "term": "forest",
+  "saved": "foret.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMeenikunno_maastikukaiteala.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rutake\" title=\"User:Rutake\">Ruta Badina</a>"
+ },
+ "the": {
+  "file": "File:Cup of black tea.JPG",
+  "term": "cup of tea",
+  "saved": "the.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACup_of_black_tea.JPG",
+  "licence": "CC BY-SA 4.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:AntanO\" title=\"User:AntanO\">AntanO</a>"
  }
 }

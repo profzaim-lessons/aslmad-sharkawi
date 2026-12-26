@@ -370,3 +370,9 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 .kv .row{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:10px 2px;border-bottom:1px solid #22304c}
 .kv .row:last-child{border-bottom:0}
 @media(max-width:520px){.kv .row{gap:10px}}
+
+.credit{font-size:11.5px;color:#8fa3c8;margin:8px 0 0;line-height:1.5}
+.credit a{color:#7cc4ff;text-decoration:underline}
+
+.pic{position:relative}
+.pic .cc{position:absolute;inset-inline-end:3px;bottom:3px;width:16px;height:16px;border-radius:50%;background:rgba(10,15,28,.72);color:#cfe3ff;font-size:10px;line-height:16px;text-align:center;text-decoration:none}
