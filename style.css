@@ -384,3 +384,7 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 .card .ico svg{width:30px;height:30px}
 .card .ico{line-height:0}
 .file .ico svg{width:24px;height:24px}
+
+/* --- publish fix: filled icon set reads as solid squares below ~20px --- */
+.icon-btn svg{width:22px;height:22px}
+.btn svg{width:22px;height:22px}
