@@ -118,5 +118,21 @@
   "page": "https://commons.wikimedia.org/wiki/File%3ACup_of_black_tea.JPG",
   "licence": "CC BY-SA 4.0",
   "author": "<a href=\"//commons.wikimedia.org/wiki/User:AntanO\" title=\"User:AntanO\">AntanO</a>"
+ },
+ "etoile": {
+  "file": "File:ALMA and a Starry Night.jpg",
+  "term": "starry sky night",
+  "saved": "etoile.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AALMA_and_a_Starry_Night.jpg",
+  "licence": "CC BY 4.0",
+  "author": "ESO/B. Tafreshi (twanight.org)"
+ },
+ "nuage": {
+  "file": "Drifting",
+  "saved": "nuage.jpg",
+  "artist": "The Blind Glass",
+  "licence": "CC BY-NC-ND 2.0",
+  "page": "https://www.flickr.com/photos/79892385@N00/1804991414",
+  "source": "flickr"
  }
 }
