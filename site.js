@@ -56,6 +56,20 @@
 
   /* ---------------- search ---------------- */
   const qEl = $('#q');
+  // كل تسميات المواضيع: يُبحث بالإنجليزية والعربية والفرنسية
+  const THEMES = {
+    ecole: { ar: 'المدرسة', fr: 'école' },
+    famille: { ar: 'العائلة', fr: 'famille' },
+    maison: { ar: 'المنزل', fr: 'maison' },
+    quartier: { ar: 'الحي', fr: 'quartier' },
+    nature: { ar: 'عناصر الطبيعة', fr: 'nature' },
+    animaux: { ar: 'الحيوانات', fr: 'animaux' },
+    corps: { ar: 'الجسم', fr: 'corps' },
+    nourriture: { ar: 'الطعام', fr: 'nourriture' },
+    adjectifs: { ar: 'الصفات', fr: 'adjectifs' },
+    verbes: { ar: 'الأفعال', fr: 'verbes' },
+    identite: { ar: 'الهوية', fr: 'identité' }
+  };
   // البحث لا يفرّق بين الهمزات ولا التشكيل ولا الحركات الفرنسية
   const norm = (s) => (s == null ? '' : String(s)).toLowerCase()
     .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
@@ -66,6 +80,7 @@
     .replace(/\u0629/g, '\u0647')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .trim();
+  const themeOf = (k) => THEMES[k] || { ar: '', fr: '' };
   function wPic(w) {
     const im = w.im || [];
     if (im[0] === 'img') return `<img src="img/${im[1]}" alt="" loading="lazy">`;
@@ -78,23 +93,39 @@
     if (!box) return;
     if (!qn) { box.innerHTML = ''; return; }
     const hit = (s) => norm(s).includes(qn);
-    const words = (D.words || []).map((w, i) => ({ w, i })).filter(({ w }) => hit(w.ar) || hit(w.fr) || hit(w.l) || hit(w.t));
-    const sentences = (D.sentences || []).filter((s) => hit(s.ar) || hit(s.fr) || hit(s.l) || hit(s.t));
-    const letters = (D.letters || []).map((l, i) => ({ l, i })).filter(({ l }) => hit(l.c) || hit(l.name) || hit(l.ar) || hit(l.iso));
-    const lessons = (D.lessons || []).map((l, i) => ({ l, i })).filter(({ l }) => hit(l.title) || hit(l.obj) || hit(l.axis));
-    const stories = (D.stories || []).map((s, i) => ({ s, i })).filter(({ s }) => hit(s.title) || hit(s.body) || hit(s.moral) || hit(s.fr_body));
-    const posts = (D.posts || []).filter((p) => hit(p.title) || (p.body || []).join(' ').toLowerCase().includes(qn));
+    const any = (...parts) => parts.some((p) => Array.isArray(p) ? p.some(hit) : hit(p));
+    // كل حقل في الكلمة قابل للبحث: تيفيناغ، لاتيني، عربية، فرنسية، الموضوع (بثلاث لغات)، اسم الصورة أو الرسم
+    const words = (D.words || []).map((w, i) => ({ w, i })).filter(({ w }) => {
+      const th = themeOf(w.th);
+      const im = w.im || [];
+      return any(w.t, w.l, w.ar, w.fr, w.th, th.ar, th.fr, im[1]);
+    });
+    const sentences = (D.sentences || []).filter((s) => {
+      const im = s.im || [];
+      return any(s.t, s.l, s.ar, s.fr, im[1]);
+    });
+    const letters = (D.letters || []).map((l, i) => ({ l, i })).filter(({ l }) =>
+      any(l.c, l.name, l.iso, l.ipa, l.ar, l.note, l.ex && l.ex.t, l.ex && l.ex.l, l.ex && l.ex.ar, l.ex && l.ex.fr));
+    const lessons = (D.lessons || []).map((l, i) => ({ l, i })).filter(({ l }) =>
+      any(l.title, l.obj, l.axis, l.axisTif, l.lv, l.words && l.words.map((x) => x.t || x)));
+    const stories = (D.stories || []).map((s, i) => ({ s, i })).filter(({ s }) =>
+      any(s.title, s.t, s.body, s.moral, s.fr_body, s.words && s.words.map((x) => [x.t, x.ar, x.fr])));
+    const posts = (D.posts || []).filter((p) => any(p.title, p.tag, p.date, p.body));
     let out = '';
     const group = (title, n, items) => n ? `<div class="result-group"><h2>${title} (${n})</h2><div class="items">${items}</div></div>` : '';
-    out += group('الكلمات', words.length, words.slice(0, 24).map(({ w, i }) => `<a class="item" href="word-${String(i + 1).padStart(3, '0')}.html">
+    out += group('الكلمات', words.length, words.slice(0, 24).map(({ w, i }) => {
+      const th = themeOf(w.th);
+      return `<a class="item" href="word-${String(i + 1).padStart(3, '0')}.html">
         <div class="pic">${wPic(w)}</div>
-        <div><div class="t tif">${w.t}</div><div class="lat">${w.l}</div><div class="ar">${w.ar}</div><div class="fr">${w.fr}</div></div></a>`).join('')
+        <div><div class="t tif">${w.t}</div><div class="lat">${w.l}</div><div class="ar">${w.ar}</div><div class="fr">${w.fr}</div>
+        <div class="meta">${th.ar}</div></div></a>`;
+    }).join('')
       + (words.length > 24 ? `<p class="meta">و${words.length - 24} نتيجة أخرى. <a href="words.html">افتح صفحة الكلمات لتصفية أدق</a>.</p>` : ''));
     out += group('الجمل', sentences.length, sentences.map((s) => `<a class="item" href="sentences.html">
         <div class="pic">${wPic(s)}</div>
         <div><div class="t tif">${s.t}</div><div class="ar">${s.ar}</div><div class="fr">${s.fr}</div></div></a>`).join(''));
     out += group('الحروف', letters.length, letters.map(({ l, i }) => `<a class="item" href="letter-${String(i + 1).padStart(2, '0')}.html">
-        <div><div class="t tif">${l.c}</div><div class="ar">${l.name} — ${l.ar || ''}</div></div></a>`).join(''));
+        <div><div class="t tif">${l.c}</div><div class="ar">${l.name} — ${l.ar || ''}</div><div class="meta">${l.iso || ''} ${l.ipa || ''}</div></div></a>`).join(''));
     out += group('الدروس', lessons.length, lessons.map(({ l, i }) => `<a class="item" href="lesson-${String(i + 1).padStart(2, '0')}.html">
         <div><div class="ar" style="font-weight:600">${l.title}</div><div class="fr">المستوى ${l.lv} · ${l.axis}</div></div></a>`).join(''));
     out += group('القصص', stories.length, stories.map(({ s, i }) => `<a class="item" href="story-${String(i + 1).padStart(2, '0')}.html">
