@@ -1,4 +1,4 @@
-/* أسلمد تيس — منطق الموقع */
+/* أنلماد تيس — منطق الموقع */
 (function () {
   'use strict';
   const D = window.DATA || {};
