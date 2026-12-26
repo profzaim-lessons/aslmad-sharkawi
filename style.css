@@ -388,3 +388,5 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 /* --- publish fix: filled icon set reads as solid squares below ~20px --- */
 .icon-btn svg{width:22px;height:22px}
 .btn svg{width:22px;height:22px}
+/* filled icons on the teal primary button: cut-out details must take the button colour, not the page colour */
+.btn.primary svg [fill="#0a0f1c"]{fill:var(--accent)}
