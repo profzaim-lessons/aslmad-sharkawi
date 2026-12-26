@@ -204,8 +204,8 @@
   "tif": "ⴱⴷⵓ ⵙ ⵜⵉⵎⵙⵉⵔⵉⵏ"
  },
  "قراءة صوتية مولّدة": {
-  "fr": "Lecture par voix générée par IA",
-  "tif": "ⵜⵉⵖⵔⵉ ⵙ ⵉⵎⵙⵍⵉ"
+  "fr": "Lecture générée par IA",
+  "tif": "ⵜⵉⵖⵔⵉ ⵙ ⵓⵎⵙⵍⵉ ⵏ AI"
  },
  "اقرأ المنشور": {
   "fr": "Lire l’article",
@@ -371,7 +371,7 @@
   "fr": "Emploi du temps A4 bilingue, imprimable et exportable"
  },
  "قصة قصيرة بقراءة صوتية مولّدة": {
-  "fr": "Conte court avec lecture générée par IA"
+  "fr": "Conte court lu générée par IA"
  },
  "كلمة أمازيغية بصورتها ومعناها بالعربية والفرنسية": {
   "fr": "Mot amazigh avec son image et son sens en arabe et en français"
@@ -397,8 +397,8 @@
  "جُمعت الدروس في أربعة محاور: الاستماع والتحدث، القراءة، الكتابة، الظواهر اللغوية. ولكل مستوى من المستويات الستة درس في كل محور، أي أربعة وعشرون درسا.": {
   "fr": "Les leçons sont organisées en quatre axes : écouter et parler, lecture, écriture, faits de langue. Chacun des six niveaux compte une leçon par axe, soit vingt-quatre leçons."
  },
- "فضاء للأستاذ وفضاء للتلميذ في موقع واحد: الحروف والأرقام والمعجم المصوّر، دروس مرتّبة على ستة مستويات وأربعة محاور، قصص مسموعة بقراءة صوتية مولّدة، ألعاب، وملفات تربوية جاهزة للطبع. اللغة الأمازيغية بحرف تيفيناغ، مع العربية والفرنسية.": {
-  "fr": "Un espace pour le professeur et un espace pour l’élève sur un seul site : lettres et nombres, lexique illustré, leçons réparties en six niveaux et quatre axes, contes avec lecture générée par IA, jeux et documents pédagogiques prêts à imprimer. L’amazighe en tifinagh, avec l’arabe et le français."
+ "فضاء للأستاذ وفضاء للتلميذ في موقع واحد: الحروف والأرقام والمعجم المصوّر، دروس مرتّبة على ستة مستويات وأربعة محاور، قصص بقراءة صوتية مولّدة، ألعاب، وملفات تربوية جاهزة للطبع. اللغة الأمازيغية بحرف تيفيناغ، مع العربية والفرنسية.": {
+  "fr": "Un espace pour le professeur et un espace pour l’élève sur un seul site : lettres et nombres, lexique illustré, leçons réparties en six niveaux et quatre axes, contes lus générée par IA, jeux et documents pédagogiques prêts à imprimer. L’amazighe en tifinagh, avec l’arabe et le français."
  },
  "حليّ فضية أمازيغية": {
   "fr": "Bijoux amazighs en argent"
@@ -787,8 +787,8 @@
  "التأمل يوسّع الفهم": {
   "fr": "La réflexion élargit la compréhension"
  },
- "أربعون قصة مسموعة بقراءة صوتية مولّدة": {
-  "fr": "Quarante contes avec lecture générée par IA"
+ "أربعون قصة بقراءة صوتية مولّدة": {
+  "fr": "Quarante contes lus générée par IA"
  },
  "استعمال الزمن: اكتب في الموقع واطبع A4": {
   "fr": "Emploi du temps : saisissez sur le site et imprimez en A4"
