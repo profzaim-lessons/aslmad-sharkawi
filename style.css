@@ -456,3 +456,6 @@ header.site{backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blu
  .btn,button,.card.link,.thumb{transition:none}
  .btn:active,button:active,.card.link:active,.thumb:active{transform:none}
 }
+
+/* hidden attribute must win over .btn/.row display rules */
+[hidden]{display:none!important}

@@ -49,6 +49,7 @@ def shell(page_title, desc, path):
 
 
 PREFIX = ""
+STATUS = ""
 
 
 def prefix_links(out, prefix):
@@ -83,7 +84,11 @@ def mind_html(mind):
     branches = ""
     for b in mind["branches"]:
         items = "".join(
-            '<li><span class="tif">%s</span><span>%s</span></li>' % (esc(i.get("tif")), esc(i.get("ar")))
+            '<li><span class="tif">%s</span><span>%s</span></li>'
+            % (esc(i.get("tif")),
+               esc(i.get("ar")) if (i.get("ar") or "").strip()
+               else ('<span style="color:var(--muted);font-size:11px">ترجمة تحتاج مصدر</span>'
+                     if len((i.get("tif") or "").strip()) > 2 and (b.get("ar") or "").strip() == "المفردات" else ''))
             for i in (b.get("items") or []))
         branches += ('<div class="mm-b"><div class="mm-h">'
                      + ('<span class="tif">%s</span>' % esc(b.get("tif")) if b.get("tif") else "")
@@ -97,11 +102,17 @@ def mind_html(mind):
 # ---------------------------------------------------------------- pages
 def word_card(w):
     img = w.get("img") or ""
+    ar = (w.get("ar") or "").strip()
     pic = ('<img src="%s" alt="%s" loading="lazy" style="width:56px;height:56px;object-fit:cover;border-radius:10px">'
-           % (esc(img), esc(w.get("ar")))) if img else ""
+           % (esc(img), esc(ar))) if img else ""
+    if ar:
+        tail = '<div class="ar">%s</div><div class="meta" style="font-size:11px">%s</div>' % (
+            esc(ar), esc(w.get("src") or ""))
+    else:
+        tail = ('<div class="ar" style="color:var(--muted);font-size:12px">ترجمة تحتاج مصدر</div>')
     return ('<div class="item">%s<div><div class="t tif">%s</div><div class="lat">%s</div>'
-            '<div class="ar">%s</div><div class="fr">%s</div></div></div>'
-            % (pic, esc(w.get("tif")), esc(w.get("l")), esc(w.get("ar")), esc(w.get("fr"))))
+            '%s</div></div>'
+            % (pic, esc(w.get("tif")), esc(w.get("l")), tail))
 
 
 def quiz_block(ex):
@@ -155,6 +166,10 @@ def lesson_page(u, l, idx, lessons):
     if l.get("exercise"):
         ex = ('<h2>تمرين</h2><p class="meta">اختر الجواب الصحيح — التصحيح فوري.</p>%s'
               % "".join(quiz_block(e) for e in l["exercise"]))
+    else:
+        ex = ('<h2>تمرين</h2><div class="card"><p style="margin:0">تمارين هذا الدرس مؤجّلة: '
+              'مفرداته ما زالت بلا ترجمة موثّقة، والتمارين لا تُبنى إلا على كلمات لها مصدر. '
+              'ستُضاف بمجرّد توثيقها.</p></div>')
 
     game = ""
     if l.get("game"):
@@ -241,10 +256,11 @@ def units_page(units):
     main = """
 <h1>الوحدات</h1>
 <p class="lede">دروس اللغة الأمازيغية بالتعليم الصريح، مرتّبة في وحدات كما في البرنامج الرسمي: لكل وحدة دروسها، ولكل درس هدفه ومفرداته وخطاطته وتمارينه ولعبته، ثم روائز الوحدة.</p>
+%s
 <div class="grid">%s</div>
 <p class="row" style="margin-top:22px"><a class="btn primary" href="tests.html">الروائز</a>
 <a class="btn" href="lessons.html">الدروس حسب المستوى</a></p>
-""" % cards
+""" % (STATUS, cards)
     return page("الوحدات — أنلماد تيس", "وحدات التعليم الصريح للأمازيغية: دروس وتمارين وخطاطات وألعاب وروائز.", "units.html", main)
 
 
@@ -306,7 +322,7 @@ def combos_page(combos):
                  '<p>%d حصة · %d كلمة</p></a>'
                  % (pre, esc(c.get("label_ar") or ""), esc(u.get("ar") or ""), esc(u.get("tif") or ""),
                     st.get("sessions", 0), st.get("words", 0)))
-    main = ('<h1>الوحدات</h1><p class="lede">اختر المسار والجهة.</p><div class="grid">%s</div>' % rows)
+    main = ('<h1>الوحدات</h1><p class="lede">اختر المسار والجهة.</p>%s<div class="grid">%s</div>' % (STATUS, rows))
     return page("الوحدات — أنلماد تيس", "وحدات التعليم الصريح: مسارات وجهات.", "units.html", main)
 
 
@@ -317,6 +333,24 @@ def main():
     data = json.load(open(args.data, encoding="utf-8"))
     made = []
     if data.get("combos"):
+        global STATUS
+        allw, src = set(), set()
+        for c in data["combos"]:
+            for u in c.get("units") or []:
+                for l in u.get("lessons") or []:
+                    for w in l.get("words") or []:
+                        t = (w.get("tif") or "").strip()
+                        if not t:
+                            continue
+                        allw.add(t)
+                        if (w.get("ar") or "").strip() and w.get("src"):
+                            src.add(t)
+        STATUS = ('<div class="card" style="border-inline-start:3px solid var(--accent)">'
+                  '<p style="margin:0"><strong>حالة الترجمة:</strong> %d كلمة من %d لها ترجمة عربية موثّقة '
+                  '(المعجم المدرسي — IRCAM، ومعجم التطبيق). الكلمات الباقية مكتوبة بالتيفيناغ ومعلّمة '
+                  '«ترجمة تحتاج مصدر»: لم تُترجم هنا لأن المصدر الرسمي لا يغطيها، والتمارين والألعاب '
+                  'لا تستعمل إلا الكلمات الموثّقة.</p></div>'
+                  % (len(src), len(allw)))
         made = build_combos(data["combos"])
         print("built %d pages" % len(made))
         for m in made:
