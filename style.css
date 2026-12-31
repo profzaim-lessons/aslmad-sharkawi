@@ -406,3 +406,37 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
   table.tt td,table.tt th{padding:6px 5px}
   table.tt th{font-size:12px}
 }
+
+/* ---------- units, mind maps, tests (explicit teaching) ---------- */
+.gwrap{max-width:760px}
+.gbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;font-weight:600}
+.gq{font-size:22px;line-height:1.6;margin:6px 0 16px}
+.gq .tif{color:var(--accent);font-size:30px}
+.gopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.gopt{background:#111a2e;border:1px solid #22304c;border-radius:14px;padding:10px;cursor:pointer;text-align:center;color:inherit}
+.gopt img{width:100%;height:120px;object-fit:cover;border-radius:10px}
+.gopt .tt2{font-size:22px;color:var(--accent);margin-top:6px}
+.gopt.ok{border-color:#1e9e5a;box-shadow:0 0 0 2px #1e9e5a inset}
+.gopt.bad{border-color:#d9534f;box-shadow:0 0 0 2px #d9534f inset}
+.gopt[disabled]{cursor:default;opacity:.85}
+.gbar2{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.mind{padding:12px}
+.mm{display:grid;gap:16px}
+.mm-center{justify-self:center;text-align:center;border:2px solid var(--accent);border-radius:16px;
+  padding:9px 24px;background:var(--surface-2);line-height:1.5}
+.mm-center .mm-tif{display:block;font-size:20px;color:var(--accent)}
+.mm-center .mm-ar{font-size:15px;font-weight:700}
+.mm-branches{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  border-top:2px solid rgba(46,196,182,.45);padding-top:16px}
+.mm-b{position:relative;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.mm-b::before{content:'';position:absolute;top:-18px;inset-inline-start:50%;width:2px;height:16px;
+  background:rgba(46,196,182,.45)}
+.mm-h{display:flex;align-items:baseline;gap:8px;color:var(--accent);font-weight:700;margin-bottom:7px}
+.mm-h .tif{font-size:17px}
+.mm-items{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mm-items li{display:flex;gap:9px;align-items:baseline;font-size:14px;color:var(--muted);
+  border-inline-start:2px solid var(--line);padding-inline-start:9px}
+.mm-items li .tif{color:var(--ink);font-size:15px}
+.stars{font-size:30px;letter-spacing:8px;color:var(--warn);line-height:1.2}
+.test .tbody .card{margin-top:10px}
+.unit-tif{font-family:'Tifinagh';font-size:24px;color:var(--accent);margin-bottom:4px}
