@@ -563,3 +563,39 @@
     next();
   }
 })();
+
+/* ---- v2: theme toggle (dark by default, remembered) ---- */
+(function () {
+  var KEY = 'anlmad-theme';
+  var root = document.documentElement;
+  try {
+    var saved = localStorage.getItem(KEY);
+    if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  function current() { return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark'; }
+  function apply(t) {
+    root.setAttribute('data-theme', t);
+    try { localStorage.setItem(KEY, t); } catch (e) {}
+    var b = document.getElementById('theme-toggle');
+    if (b) {
+      b.setAttribute('aria-label', t === 'light' ? 'الوضع الليلي' : 'الوضع النهاري');
+      b.setAttribute('title', t === 'light' ? 'الوضع الليلي' : 'الوضع النهاري');
+      b.innerHTML = t === 'light'
+        ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>'
+        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>';
+    }
+  }
+  function mount() {
+    var tools = document.querySelector('header.site .tools');
+    if (!tools || document.getElementById('theme-toggle')) return;
+    var b = document.createElement('button');
+    b.id = 'theme-toggle';
+    b.className = 'icon-btn';
+    b.type = 'button';
+    b.addEventListener('click', function () { apply(current() === 'light' ? 'dark' : 'light'); });
+    tools.insertBefore(b, tools.firstChild);
+    apply(current());
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
+  else mount();
+})();

@@ -459,3 +459,148 @@ header.site{backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blu
 
 /* hidden attribute must win over .btn/.row display rules */
 [hidden]{display:none!important}
+
+/* ============================================================
+   v2 — هيئة تعلّم حديثة (طبقة تصميم فوق الأنماط السابقة)
+   ============================================================ */
+:root{
+  --bg:#070c16; --surface:#0e1728; --surface-2:#152136; --surface-3:#1b2a45;
+  --line:#1e2f4b; --line-soft:#17253c;
+  --ink:#eef3fd; --muted:#93a4c2;
+  --accent:#2dd4bf; --accent-2:#6366f1; --accent-soft:#2dd4bf1a;
+  --warn:#f6b355; --ok:#34d399; --bad:#fb7185;
+  --radius:18px; --radius-sm:12px; --radius-lg:26px;
+  --shadow-sm:0 1px 2px #0000004d;
+  --shadow:0 18px 40px -24px #000000cc;
+  --max:1140px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+html[data-theme="light"]{
+  --bg:#f6f8fc; --surface:#ffffff; --surface-2:#eef2f9; --surface-3:#e6ecf6;
+  --line:#dbe3ef; --line-soft:#e8edf6;
+  --ink:#101a2c; --muted:#5b6b86;
+  --accent:#0d9488; --accent-2:#4f46e5; --accent-soft:#0d948814;
+  --shadow-sm:0 1px 2px #0b122018;
+  --shadow:0 20px 45px -28px #0b122040;
+}
+html{color-scheme:dark}
+html[data-theme="light"]{color-scheme:light}
+
+body{
+  font-size:16.5px; line-height:1.85; letter-spacing:0;
+  background:
+    radial-gradient(1100px 520px at 85% -10%, #2dd4bf12, transparent 60%),
+    radial-gradient(900px 460px at 8% 0%, #6366f112, transparent 62%),
+    var(--bg);
+  background-attachment:fixed;
+}
+html[data-theme="light"] body{
+  background:
+    radial-gradient(1000px 480px at 88% -12%, #0d94880f, transparent 60%),
+    radial-gradient(820px 420px at 6% 0%, #4f46e50d, transparent 62%),
+    var(--bg);
+}
+h1,h2,h3{line-height:1.35;letter-spacing:-.2px}
+h1{font-size:clamp(25px,3.6vw,38px);font-weight:800;margin:14px 0 10px}
+h2{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:34px 0 14px}
+h3{font-size:17px;font-weight:700}
+.lede{color:var(--muted);font-size:16.5px;max-width:68ch}
+.meta{color:var(--muted);font-size:13.5px}
+main{padding-bottom:26px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+/* --- header --- */
+header.site{
+  background:color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter:saturate(1.2) blur(14px);
+  border-bottom:1px solid var(--line-soft);
+  box-shadow:0 1px 0 #0000001a;
+}
+.bar{height:64px;gap:16px}
+.logo{font-size:18px;font-weight:800}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;border:1px solid var(--line);
+  background:linear-gradient(150deg,#2dd4bf2e,#6366f12e);
+  box-shadow:inset 0 1px 0 #ffffff1a;
+}
+nav.main{gap:6px;padding:6px 16px 12px}
+nav.main a{
+  padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;
+  border:1px solid transparent;transition:all .18s var(--ease);
+}
+nav.main a:hover{background:var(--surface-2);border-color:var(--line);color:var(--ink);transform:translateY(-1px)}
+nav.main a[aria-current="page"]{
+  color:#04211f;background:linear-gradient(140deg,var(--accent),#22b8a6);
+  border-color:transparent;box-shadow:0 6px 18px -10px var(--accent);
+}
+html[data-theme="light"] nav.main a[aria-current="page"]{color:#fff}
+.icon-btn{border-radius:12px;transition:all .18s var(--ease)}
+.icon-btn:hover{transform:translateY(-1px);background:var(--surface-2)}
+.lang{border-radius:12px}
+.lang button{border-radius:10px;transition:all .18s var(--ease)}
+.lang button[aria-pressed="true"]{background:var(--surface-3);color:var(--ink)}
+
+/* --- cards --- */
+.card{
+  border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,var(--surface),color-mix(in srgb,var(--surface) 88%, #000 12%));
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s var(--ease);
+}
+.card.link:hover,.card.link:focus-visible{
+  transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%, var(--line));
+  box-shadow:var(--shadow);
+}
+.card h3{margin:0 0 6px}
+.grid{gap:16px}
+
+/* --- buttons --- */
+.btn{
+  border-radius:12px;font-weight:700;letter-spacing:.1px;
+  transition:transform .16s var(--ease),box-shadow .16s var(--ease),background .16s var(--ease);
+}
+.btn.primary{
+  background:linear-gradient(140deg,var(--accent),#1fb6a4);color:#04211f;border:0;
+  box-shadow:0 10px 24px -14px var(--accent);
+}
+html[data-theme="light"] .btn.primary{color:#fff;background:linear-gradient(140deg,#0d9488,#0f766e)}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary:hover{box-shadow:0 16px 30px -16px var(--accent)}
+.mini{border-radius:11px;transition:all .16s var(--ease)}
+.mini:hover{border-color:var(--accent);color:var(--ink)}
+
+/* --- lesson words / mind map --- */
+.item{border-radius:var(--radius-sm);border:1px solid var(--line-soft);background:var(--surface-2);
+  transition:border-color .18s var(--ease),transform .18s var(--ease)}
+.item:hover{border-color:var(--line);transform:translateY(-1px)}
+.mm{border-radius:var(--radius)}
+.mm-center{border-radius:999px;box-shadow:0 8px 22px -16px var(--accent)}
+.mm-b{border-radius:var(--radius-sm);background:var(--surface-2)}
+
+/* --- motion --- */
+@media (prefers-reduced-motion:no-preference){
+  main > *{animation:rise .42s var(--ease) both}
+  main > *:nth-child(2){animation-delay:.03s}
+  main > *:nth-child(3){animation-delay:.06s}
+  main > *:nth-child(4){animation-delay:.09s}
+  main > *:nth-child(n+5){animation-delay:.12s}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* --- footer --- */
+footer.site{border-top:1px solid var(--line-soft);background:color-mix(in srgb,var(--bg) 70%, #000 30%)}
+footer.site .foot{color:var(--muted);font-size:13.5px}
+
+/* --- mobile first tweaks --- */
+@media (max-width:480px){
+  body{font-size:16px}
+  .bar{height:58px;padding:0 14px;gap:10px}
+  .logo{font-size:16px}
+  .logo .mark{width:32px;height:32px;border-radius:10px}
+  h1{font-size:24px;margin:10px 0 8px}
+  .lede{font-size:15.5px}
+  .card{padding:16px}
+  nav.main a{padding:8px 12px;font-size:13.5px}
+  .btn{min-height:44px}
+}
