@@ -409,7 +409,7 @@
       x.fillText(t, pad + cw + (cw * 7) * (i + 1) / 4, y + 24);
     });
     x.fillStyle = '#666'; x.font = '10px ' + F;
-    x.fillText('تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026', W / 2, y + 62);
+    x.fillText('تصميم وتطوير الأستاذ سفيان زعيم', W / 2, y + 62);
     const a = document.createElement('a');
     a.download = 'استعمال-الزمن.' + ext;
     a.href = c.toDataURL(mime, 0.92);
@@ -435,7 +435,7 @@
           <div><b>السنة الدراسية</b><span>${f('year')}</span></div>
         </div>
         <div style="grid-column:1/-1;border-top:1px solid #2a3b5a;padding-top:10px;font-size:11.5px;color:var(--muted)">
-          تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026</div>
+          تصميم وتطوير الأستاذ سفيان زعيم</div>
       </div>`;
     };
     cf.addEventListener('input', render);
@@ -461,7 +461,7 @@
         y += 42;
       });
       x.fillStyle = '#93a1bd'; x.font = '12px sans-serif'; x.textAlign = 'center';
-      x.fillText('تصميم الأستاذ أحمد الشرقاوي — كل الحقوق محفوظة 2026', W / 2, H - 24);
+      x.fillText('تصميم وتطوير الأستاذ سفيان زعيم', W / 2, H - 24);
       const a = document.createElement('a'); a.download = 'carte-enseignant.png'; a.href = c.toDataURL('image/png'); a.click();
       toast('نُزّلت البطاقة');
     };
