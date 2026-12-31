@@ -448,7 +448,7 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 @keyframes zRise{from{opacity:0;transform:translateY(10px) scale(.996)}to{opacity:1;transform:none}}
 main,.main{animation:zRise .34s cubic-bezier(.22,1,.36,1)}
 .card.link,.post,.thumb{animation:zRise .34s cubic-bezier(.22,1,.36,1)}
-.btn,button,.card.link,.thumb{transition:transform .18s cubic-bezier(.22,.8,.2,1),box-shadow .18s ease}
+.btn,button,.card.link,.thumb{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s ease}
 .btn:active,button:active,.card.link:active,.thumb:active{transform:scale(.97)}
 header.site{backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blur(12px) saturate(1.1)}
 @media (prefers-reduced-motion:reduce){
