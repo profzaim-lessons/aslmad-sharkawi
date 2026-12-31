@@ -59,6 +59,7 @@ def prefix_links(out, prefix):
         return out
     for name in ("units.html", "tests.html"):
         out = out.replace('"%s"' % name, '"%s%s"' % (prefix, name))
+        out = out.replace('"%s#' % name, '"%s%s#' % (prefix, name))
     out = re.sub(r'"(unit-(\d+)(?:-(?:lesson|game)-\d+)?\.html)"', lambda m: '"%s%s"' % (prefix, m.group(1)), out)
     return out
 
