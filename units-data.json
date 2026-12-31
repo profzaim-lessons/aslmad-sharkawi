@@ -796,7 +796,10 @@
          }
         ]
        },
-       "source": "e-tice/t1-CENTRE-w3s2"
+       "source": "e-tice/t1-CENTRE-w3s2",
+       "game": {
+        "qs": []
+       }
       },
       {
        "tif": "ⵜⵉⵔⵎⵜ 7",
@@ -2358,7 +2361,10 @@
          }
         ]
        },
-       "source": "e-tice/t1-NORD-w3s2"
+       "source": "e-tice/t1-NORD-w3s2",
+       "game": {
+        "qs": []
+       }
       },
       {
        "tif": "ⵜⵉⵔⵎⵜ 7",

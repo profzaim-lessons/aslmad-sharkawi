@@ -85,6 +85,10 @@ def main():
                     if qs:
                         l["game"] = {"qs": qs}
                         stats["games"] += 1
+                elif sw and any((w.get("tif") or "").strip() in {"ⵍⵍⵉ", "ⴰⵎ", "ⴰⵚⵉⴹⵓⴹ"} for w in (l.get("words") or [])):
+                    # the lesson had a game before its word list was cleaned: keep the
+                    # page, with a plain notice instead of questions
+                    l["game"] = {"qs": []}
                 else:
                     l.pop("game", None)
             # ---- unit test from every documented word of the unit

@@ -199,6 +199,17 @@ def game_page(u, l, idx):
     path = "unit-%d-game-%d.html" % (n, idx)
     g = l.get("game") or {}
     qs = g.get("qs") or []
+    if not qs:
+        main = (
+            '<p class="meta"><a href="units.html">الوحدات</a> › '
+            '<a href="unit-%d.html">الوحدة %d</a> › '
+            '<a href="unit-%d-lesson-%d.html">الدرس %d</a></p>'
+            '<h1>لعبة الدرس %d: %s</h1>'
+            '<div class="card"><p style="margin:0">اللعبة كتزيد من بعد ما توثّق المفردات: '
+            'مفردات هذا الدرس ما زال ما عندها ترجمة موثّقة كافية باش تتبنى لعبة عليها.</p>'
+            '<p style="margin:10px 0 0"><a class="btn ghost" href="unit-%d-lesson-%d.html">رجوع للدرس</a></p></div>'
+            % (n, n, n, idx, idx, idx, esc(l.get("ar")), n, idx))
+        return page("لعبة الدرس %d — %s" % (idx, u.get("ar", "")), l.get("obj") or "", path, main)
     main = """
 <p class="meta"><a href="units.html">الوحدات</a> › <a href="unit-%d.html">الوحدة %d</a> › <a href="unit-%d-lesson-%d.html">الدرس %d</a></p>
 <h1>لعبة الدرس %d: %s</h1>
