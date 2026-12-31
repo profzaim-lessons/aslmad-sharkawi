@@ -48,12 +48,26 @@ def shell(page_title, desc, path):
     return head, footer
 
 
+PREFIX = ""
+
+
+def prefix_links(out, prefix):
+    """Rewrite the internal links of a generated page so a whole build can be
+    emitted under a per-combination prefix (track x region)."""
+    if not prefix:
+        return out
+    for name in ("units.html", "tests.html"):
+        out = out.replace('"%s"' % name, '"%s%s"' % (prefix, name))
+    out = re.sub(r'"(unit-(\d+)(?:-(?:lesson|game)-\d+)?\.html)"', lambda m: '"%s%s"' % (prefix, m.group(1)), out)
+    return out
+
+
 def page(title, desc, path, main):
     head, footer = shell(title, desc, path)
-    out = head + "<main>\n" + main.strip() + "\n" + footer
-    with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
+    out = prefix_links(head + "<main>\n" + main.strip() + "\n" + footer, PREFIX)
+    with open(os.path.join(ROOT, PREFIX + path), "w", encoding="utf-8") as f:
         f.write(out)
-    return path
+    return PREFIX + path
 
 
 # ---------------------------------------------------------------- mind map
@@ -260,13 +274,55 @@ def tests_page(units):
     return page("الروائز — أنلماد تيس", "روائز وحدات التعليم الصريح للأمازيغية بتصحيح فوري ونجوم.", "tests.html", main)
 
 
+def build_combos(combos):
+    """One build per (track x region) combination, each under its own prefix."""
+    global PREFIX
+    made = []
+    for c in combos:
+        PREFIX = "u%d%s-" % (c["track"], (c.get("variant") or "")[:1].lower())
+        units = c.get("units") or []
+        for u in units:
+            made.append(unit_page(u, units))
+            for i, l in enumerate(u.get("lessons") or [], 1):
+                made.append(lesson_page(u, l, i, u["lessons"]))
+                if l.get("game"):
+                    made.append(game_page(u, l, i))
+        made.append(units_page(units))
+        made.append(tests_page(units))
+    PREFIX = ""
+    made.append(combos_page(combos))
+    return made
+
+
+def combos_page(combos):
+    """Index of every track x region combination."""
+    rows = ""
+    for c in combos:
+        pre = "u%d%s-" % (c["track"], (c.get("variant") or "")[:1].lower())
+        u = (c.get("units") or [{}])[0]
+        st = c.get("stats") or {}
+        rows += ('<a class="card link" href="%sunits.html"><div class="meta">%s</div>'
+                 '<h3>%s</h3><div class="tif" style="color:var(--accent);font-size:20px">%s</div>'
+                 '<p>%d حصة · %d كلمة</p></a>'
+                 % (pre, esc(c.get("label_ar") or ""), esc(u.get("ar") or ""), esc(u.get("tif") or ""),
+                    st.get("sessions", 0), st.get("words", 0)))
+    main = ('<h1>الوحدات</h1><p class="lede">اختر المسار والجهة.</p><div class="grid">%s</div>' % rows)
+    return page("الوحدات — أنلماد تيس", "وحدات التعليم الصريح: مسارات وجهات.", "units.html", main)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=os.path.join(ROOT, "units-data.json"))
     args = ap.parse_args()
     data = json.load(open(args.data, encoding="utf-8"))
-    units = data.get("units") or []
     made = []
+    if data.get("combos"):
+        made = build_combos(data["combos"])
+        print("built %d pages" % len(made))
+        for m in made:
+            print("  " + m)
+        return
+    units = data.get("units") or []
     for u in units:
         made.append(unit_page(u, units))
         for i, l in enumerate(u.get("lessons") or [], 1):
