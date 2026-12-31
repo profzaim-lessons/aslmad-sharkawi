@@ -440,3 +440,6 @@ button.chip.on,button.chip:hover{background:#1d3a63;border-color:#3f6ea8;color:#
 .stars{font-size:30px;letter-spacing:8px;color:var(--warn);line-height:1.2}
 .test .tbody .card{margin-top:10px}
 .unit-tif{font-family:'Tifinagh';font-size:24px;color:var(--accent);margin-bottom:4px}
+
+/* Tifinagh in small meta lines: legible size */
+.meta .tif,.sub-head .tif{font-size:17px;line-height:1.4}
