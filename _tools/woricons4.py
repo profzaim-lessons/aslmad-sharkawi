@@ -21,3 +21,4 @@ W["ombre"] = sh(50, 84, 32, 6, ".35") + (
  '<ellipse cx="62" cy="78" rx="28" ry="8" fill="%s" opacity=".5"/>'
  '<path d="M56 26l10 5" stroke="%s" stroke-width="4" stroke-linecap="round" opacity=".7"/>'
 ) % (ID, I, SH, A)
+import woricons5  # noqa
