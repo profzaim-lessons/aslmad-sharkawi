@@ -217,6 +217,7 @@ footer.site{border-top:1px solid var(--line);background:#080d18}
 @media (max-width:860px){
   .tt-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
   .tt{min-width:640px}
+  .tt.def{min-width:0}
 }
 @media print{ .tt-wrap{overflow:visible} .tt{min-width:0} }
 
@@ -637,3 +638,30 @@ figure.hero-fig.tile-fig{margin:20px 0 22px}
   .tile.big svg{width:44px;height:44px}
   .ico{width:40px;height:40px}
 }
+
+/* v3b — word tiles: Tifinagh letter in the same tile language */
+.pic.tile{display:grid;place-items:center;background:linear-gradient(150deg,#2dd4bf1f,#6366f11a);border:1px solid var(--line-soft)}
+.pic.tile .glyph{font-family:'Tifinagh',var(--font);font-size:27px;line-height:1;color:var(--accent);
+  direction:ltr;unicode-bidi:isolate;opacity:.95}
+.card .items .pic.tile .glyph{font-size:46px}
+.tile.big .glyph{font-family:'Tifinagh',var(--font);font-size:52px;line-height:1;color:var(--accent);opacity:.95}
+html[data-theme="light"] .pic.tile{background:linear-gradient(150deg,#0d948814,#4f46e50f)}
+@media (max-width:480px){
+  .pic.tile .glyph{font-size:25px}
+  .card .items .pic.tile .glyph{font-size:40px}
+  .tile.big .glyph{font-size:44px}
+}
+
+/* v3c - word definition table fits the 390px viewport */
+.card>table.tt{table-layout:fixed;width:100%}
+.card>table.tt th{width:34%;min-width:0}
+.card>table.tt td{min-width:0;overflow-wrap:anywhere}
+figure.hero-fig.tile-fig:after{display:none}
+figure.hero-fig.tile-fig{background:none;border:0}
+.tile.big .glyph{font-size:58px;opacity:1;text-shadow:0 0 20px rgba(45,212,191,.45),0 0 46px rgba(45,212,191,.22)}
+@media (max-width:480px){.tile.big .glyph{font-size:48px}}
+figure.hero-fig.tile-fig figcaption:before{display:none}
+figure.hero-fig.tile-fig{overflow:visible}
+figure.hero-fig.tile-fig figcaption{position:static;background:none;inset:auto;padding:9px 2px 0;text-align:center;color:var(--muted)}
+figure.hero-fig.tile-fig figcaption span{display:block;color:var(--muted);opacity:.75}
+figure.hero-fig.tile-fig figcaption{display:block;text-align:center}
