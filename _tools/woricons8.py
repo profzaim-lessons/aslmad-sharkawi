@@ -355,3 +355,80 @@ W["langue"] = sh() + (
  '<path d="M32 48h32" stroke="%s" stroke-width="4" stroke-linecap="round" opacity=".45"/>'
  '<path d="M74 20l6-6M82 30h8" stroke="%s" stroke-width="4" stroke-linecap="round"/>'
 ) % (TD, C, C, A)
+
+# --- v5b fixes: real torsos for people, clearer hands and thumb-down ---
+def _person2(cx, cy, col, hair=None, s=1.0):
+    r = int(11 * s)
+    b = '<circle cx="%d" cy="%d" r="%d" fill="%s"/>' % (cx, cy, r, col)
+    ty = cy + r + int(2 * s)
+    w = int(17 * s)
+    b += ('<path d="M%d %d a%d %d 0 0 1 %d 0 v%d h-%d z" fill="%s"/>'
+          % (cx - w, ty, w, int(w * 1.5), w * 2, int(20 * s), w * 2, col))
+    if hair:
+        b += ('<path d="M%d %d a%d %d 0 0 1 %d 0z" fill="%s"/>'
+              % (cx - r, cy - int(3 * s), r, int(r * 1.1), r * 2, hair))
+    return b
+
+W["je"] = sh() + _person2(48, 30, T, s=1.05)
+W["il"] = sh() + _person2(48, 30, I, s=1.05)
+W["elle"] = sh() + _person2(48, 30, R, hair=AD, s=1.05)
+W["nous"] = sh() + _person2(28, 38, T, s=0.75) + _person2(48, 28, T, s=0.85) + _person2(68, 38, TD, s=0.75)
+W["humain"] = sh() + _person2(48, 28, I, s=1.15)
+W["ami"] = sh() + _person2(32, 36, T, s=0.85) + _person2(64, 36, I, s=0.85) + (
+ '<path d="M42 44c4-3 8-3 12 0" stroke="%s" stroke-width="4" fill="none" stroke-linecap="round"/>' % A)
+
+W["laver"] = sh() + (
+ '<path d="M14 66c0-8 6-14 14-14h6c8 0 14 6 14 14v6H14z" fill="%s"/>'
+ '<path d="M20 52V36M30 50V30M40 50V34" stroke="%s" stroke-width="7" stroke-linecap="round"/>'
+ '<path d="M56 66c0-8 6-14 14-14h6c8 0 14 6 14 14v6H56z" fill="%s"/>'
+ '<path d="M62 52V36M72 50V30M82 50V34" stroke="%s" stroke-width="7" stroke-linecap="round"/>'
+ '<path d="M40 26c3 5-3 7 0 12M58 22c3 5-3 7 0 12" stroke="%s" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/>'
+) % (T, T, TD, TD, TL)
+
+W["mauvais"] = sh() + (
+ '<path d="M20 34h20v34H20z" fill="%s"/>'
+ '<path d="M44 34h14c5 0 8 4 8 9v10c0 4-2 6-5 8l-8 12c-2 3-7 2-7-2V58H44z" fill="%s"/>'
+ '<path d="M26 40v22" stroke="%s" stroke-width="4" stroke-linecap="round" opacity=".7"/>'
+ '<path d="M60 22c6 4 6 10 0 14" stroke="%s" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/>'
+) % (TD, T, C, A)
+
+W["pleurer"] = sh() + (
+ '<circle cx="48" cy="46" r="28" fill="%s"/>'
+ '<path d="M34 40c3-4 8-4 11 0M51 40c3-4 8-4 11 0" stroke="%s" stroke-width="4" fill="none" stroke-linecap="round"/>'
+ '<path d="M40 62c5-5 11-5 16 0" stroke="%s" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+ '<path d="M30 44c-5 7-5 14 0 19 5-5 5-12 0-19zM66 44c-5 7-5 14 0 19 5-5 5-12 0-19z" fill="%s"/>'
+) % ("#38bdf8", C, C, C)
+
+W["racine"] = sh() + (
+ '<path d="M48 16v22" stroke="%s" stroke-width="9" stroke-linecap="round"/>'
+ '<path d="M30 20c10 6 26 6 36 0" stroke="%s" stroke-width="5" fill="none" stroke-linecap="round"/>'
+ '<path d="M48 36 26 58M48 36l22 22M48 44 34 78M48 44l14 34" stroke="%s" stroke-width="7" fill="none" stroke-linecap="round"/>'
+ '<path d="M26 58l-8 12M70 58l8 12" stroke="%s" stroke-width="6" fill="none" stroke-linecap="round"/>'
+) % (G, TD, TD, TD)
+
+# --- v5c: flat-shouldered torsos so head and body read separately ---
+def _person3(cx, cy, col, hair=None, s=1.0):
+    r = int(10 * s); w = int(16 * s); ty = cy + r + int(4 * s); hh = int(24 * s)
+    b = '<circle cx="%d" cy="%d" r="%d" fill="%s"/>' % (cx, cy, r, col)
+    b += ('<rect x="%d" y="%d" width="%d" height="%d" rx="%d" fill="%s"/>'
+          % (cx - w, ty, w * 2, hh, int(7 * s), col))
+    if hair:
+        b += ('<path d="M%d %d a%d %d 0 0 1 %d 0z" fill="%s"/>'
+              % (cx - r, cy - int(2 * s), r, int(r * 1.05), r * 2, hair))
+    return b
+
+W["je"] = sh() + _person3(48, 28, T, s=1.0)
+W["il"] = sh() + _person3(48, 28, I, s=1.0)
+W["elle"] = sh() + _person3(48, 28, R, hair=AD, s=1.0)
+W["nous"] = sh() + _person3(26, 40, T, s=0.72) + _person3(48, 28, T, s=0.8) + _person3(70, 40, TD, s=0.72)
+W["humain"] = sh() + _person3(48, 26, I, s=1.1)
+W["ami"] = sh() + _person3(30, 36, T, s=0.8) + _person3(66, 36, I, s=0.8) + (
+ '<path d="M42 42c4-3 8-3 12 0" stroke="%s" stroke-width="4" fill="none" stroke-linecap="round"/>' % A)
+
+W["mauvais"] = sh() + (
+ '<rect x="26" y="16" width="44" height="10" rx="5" fill="%s"/>'
+ '<rect x="30" y="26" width="34" height="30" rx="8" fill="%s"/>'
+ '<rect x="34" y="52" width="13" height="28" rx="6" fill="%s"/>'
+ '<rect x="49" y="52" width="12" height="18" rx="5" fill="%s" opacity=".85"/>'
+ '<path d="M38 34v14" stroke="%s" stroke-width="4" stroke-linecap="round" opacity=".55"/>'
+) % (A, T, TD, TD, C)
