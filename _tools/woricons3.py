@@ -106,3 +106,4 @@ W["ventre"] = sh() + (
  '<circle cx="48" cy="58" r="15" fill="%s" opacity=".9"/>'
  '<path d="M48 52v12" stroke="%s" stroke-width="4" stroke-linecap="round" opacity=".6"/>'
 ) % ("#f2b48a", TL, "#c98a4b")
+import woricons4  # noqa: E402,F401  (later overrides win)
