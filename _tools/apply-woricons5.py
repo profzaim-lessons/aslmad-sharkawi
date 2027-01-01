@@ -2,7 +2,7 @@
 """Build a Tifinagh -> icon map from the French gloss on each word page, then wire tiles."""
 import re, sys, glob, json, collections
 sys.path.insert(0, '_tools')
-import woricons, woricons2, woricons3, woricons4, woricons5, woricons6, woricons7, woricons8
+import woricons, woricons2, woricons3, woricons4, woricons5, woricons6, woricons7, woricons8, woricons9
 exec(open('_tools/apply-woricons4.py', encoding='utf-8').read().split('rows = json.load')[0])
 
 rows = json.load(open('/tmp/wordmap.json'))

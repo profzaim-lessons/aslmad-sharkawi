@@ -4,7 +4,18 @@ import re, sys, json, glob, collections
 sys.path.insert(0, '_tools')
 import woricons, woricons2, woricons3, woricons4, woricons5, woricons6, woricons7
 
-EXTRA = {  # BATCHE
+EXTRA = {  # BATCHF
+ 'ⵎⵔⵥⵎ': 'ouvrir',
+ 'ⴰⵣⴳⵣⴰ': 'vert',
+ 'ⴰⵡⵔⴰⵖ': 'jaune',
+ 'ⴰⵎⴹⵓⵡⵔ': 'rond',
+ 'ⴽⴽⵓⵥ': 'quatre',
+ 'ⵢⴰⵏ': 'un',
+ 'ⵜⵓⵙⵙⵏⴰ': 'savoir',
+ 'ⵉⵙⴽ': 'corne',
+ 'ⵜⵉⵙⵍⵉⵜ': 'mariee',
+ 'ⵄⴰⵔⵉ': 'foret',
+  # BATCHE
  'ⵉⵔⵥⵥⵉ': 'guepe',
  'ⵜⴰⵎⴷⵢⴰⵣⵜ': 'poesie',
  'ⵜⵏⵣⵣⵓⵜ': 'souk',
