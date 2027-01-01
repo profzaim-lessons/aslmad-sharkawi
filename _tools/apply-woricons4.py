@@ -11,7 +11,7 @@ EXTRA = {
  'ⴰⵙⵍⵎ': 'poisson', 'ⵓⵍⵜⵎⴰ': 'soeur', 'ⴳⵎⴰ': 'frere', 'ⵉⵖⴼ': 'tete',
  'ⵜⵉⵟⵟ': 'oeil', 'ⴰⴹⴰⵔ': 'pied', 'ⴰⴷⵍⵉⵙ': 'livre', 'ⴰⵖⵔⵓⵎ': 'pain',
  'ⵜⵉⵙⵏⵜ': 'sel', 'ⵓⵟⵟⵓⵏ': 'chiffre',
- 'ⴰⵎⴰⵣⵉⵖ': 'letters', 'ⵜⴰⵎⴰⵣⵉⵖⵜ': 'letters', 'ⵜⵉⴼⵉⵏⴰⵖ': 'letters', 'ⵜⴰⵎⴰⵣⵖⴰ': 'letters',
+ 'ⴰⵎⴰⵣⵉⵖ': 'ecriture', 'ⵜⴰⵎⴰⵣⵉⵖⵜ': 'ecriture', 'ⵜⵉⴼⵉⵏⴰⵖ': 'ecriture', 'ⵜⴰⵎⴰⵣⵖⴰ': 'ecriture',
  'ⵜⴰⴳⵍⴰⵢⵜ': 'ecole', 'ⵜⵉⵔⵎⵜ': 'ville', 'ⴰⵙⵓⵏ': 'village',
  'ⵉⵍⵙ': 'bouche', 'ⵉⵣⵍⵉ': 'instrument-de-musique',
  'ⵙⵙⵉⵡⵍ': 'parler', 'ⵍⵎⴷ': 'apprendre', 'ⵉⵏⵉ': 'dire', 'ⴷⴷⵓ': 'sous',
