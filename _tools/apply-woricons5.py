@@ -35,9 +35,9 @@ for f in sorted(glob.glob('*.html')):
     s = open(f, encoding='utf-8').read()
     out, last, ch = [], 0, 0
     for m in TILE.finditer(s):
-        ahead = s[m.end():m.end() + 700]
-        wt = re.search(r'class="t tif"[^>]*>(.*?)</div>', ahead, re.S)
-        word = re.sub('<[^>]+>', '', wt.group(1)).strip() if wt else None
+        ahead = s[m.end():m.end() + 500]
+        best = re.search(r'class="t(?: tif)?"[^>]*>(.*?)</div>', ahead, re.S)
+        word = re.sub('<[^>]+>', '', best.group(1)).strip() if best else None
         key = TIF2ICON.get(word)
         ic = woricons.svg(key, 'wi') if key else ''
         if not ic:
